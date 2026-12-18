@@ -1,0 +1,10 @@
+{
+  "release": {
+    "channel": "experimental",
+    "version": "0.8.0.37",
+    "notes": "Experimental preview (system FFmpeg): AI Funnel Replay simultaneous pose labels, movement & gesture recognition, isolated pose model installs, and Status download outcome logging.",
+    "size": 176088577,
+    "sha256": "e5e5d5e6bbc8ec0ee507bd57a1ea53bcd5802965374416ec10930de1f7c51356"
+  },
+  "signature": "bmIlOLGSB3M+FXRx6hEyd7iI8HEoFxq91N8FMNEiRNuQ0uNdI5t0AG7e7ttmYYNqPqeYt3AlEnKif1D/jgX2DQ=="
+}
