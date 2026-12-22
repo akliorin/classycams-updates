@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.37",
-    "notes": "Experimental preview (system FFmpeg): AI Funnel Replay simultaneous pose labels, movement & gesture recognition, isolated pose model installs, and Status download outcome logging.",
-    "size": 176088577,
-    "sha256": "e5e5d5e6bbc8ec0ee507bd57a1ea53bcd5802965374416ec10930de1f7c51356"
+    "version": "0.8.0.62",
+    "notes": "Experimental preview (not Beta-qualified): unified reversible identity engine (Off by default), Intelligence menu, picture-based visit naming, consolidated Settings & Vision Lab Setup/Picture quality tabs, Fight check, and per-camera alert schedules.",
+    "size": 176253416,
+    "sha256": "3575809e68e238ffdbb5e2a62c4f3372a1dcbb9c66440912fc45e999a964b0e1"
   },
-  "signature": "bmIlOLGSB3M+FXRx6hEyd7iI8HEoFxq91N8FMNEiRNuQ0uNdI5t0AG7e7ttmYYNqPqeYt3AlEnKif1D/jgX2DQ=="
+  "signature": "PDXyi0Ce+NSZyxLpBBuLYkIHjF8bE/yZIR1KIzaMbt6Ol8wTZHY4XfyBbB/I/VmTBGH46PR3+K50hSrkPEWeDQ=="
 }
