@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.68",
-    "notes": "Experimental development preview 0.8.0.68 (not Beta-qualified; thorough/maximum, lifecycle, and physical device checks incomplete). Adds live YOLO26/RF-DETR CPU fallback with two-frame background accelerator retry and Quick health status, three distinct face detector architectures in Vision Lab with CPU fallback and license disclosures, and site-named installed apps with seven lazy-loaded camera icon colors and cross-tab edit conflict handling.",
-    "size": 176300742,
-    "sha256": "1c627f53b83a9a98fc86917a77cc46ddd2f5aa9b6bb45433295dd1ea2b6eb61c"
+    "version": "0.8.0.69",
+    "notes": "Experimental development preview 0.8.0.69 (not Beta-qualified; thorough/maximum, lifecycle, and physical device checks incomplete). Fixes UniFi cameras stuck between Discovery and Move here after removal from Inventory, stops classifying network-chip-only hosts as phantom cameras, corrects clothing colors under red/pink/purple light with steadier 1.5 s live label transitions, adds a replay-only Clothing color card in Vision Lab, and applies camera edits immediately during detector startup retry backoff.",
+    "size": 176290437,
+    "sha256": "ce17f2b5bddcaf06d70dfc898a6dfb36d19ed4ea2cc92075265eae9750c3190c"
   },
-  "signature": "2e6oUzY5Eu0ZJ91n3UbnlcRSOUy25/q2EGptRdUJ48uTzQR9PBA6uwW/8QaW4DHKc0ZYEzFaWbiMMrNdg05zAQ=="
+  "signature": "6g/YDPfKYK2ks4urI6z8cf+3LxgOFnUxJUbVr/LhHlQj6tSnjKtChhOuG+4wj3GwFb+eOcidAu4Qc2lgZMBqDg=="
 }
