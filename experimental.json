@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.75",
-    "notes": "Experimental preview (incomplete qualification; Beta qualification pending): adds the Status -> AI models tab and GET /api/ai-models with per-model GPU/CPU placement, resource usage, crash history, per-camera video decoder status, Intel xe GPU driver recognition, and safer process-name and log-archive diagnostics.",
-    "size": 176755987,
-    "sha256": "1b3bb505e98cf9866fb632504101ab6026a07bb279c6c99d1ad4fd855c371d52"
+    "version": "0.8.0.76",
+    "notes": "Experimental preview (incomplete qualification; Beta qualification pending): fixes Intel VA-API hardware scaling before download, GPU/NPU OpenVINO compilation without NUM_STREAMS, persistent OpenVINO cache with dynamic pose input pinning, bounded MotionWorker VA-API retry, and in-place Auto AI FPS pacing without FFmpeg restarts.",
+    "size": 176781409,
+    "sha256": "4fe3f3cce7b11b38556f6a83b27ca27bed6c5a6f1e6f2e46541f9a146783f6f0"
   },
-  "signature": "zCLWJ3Plwg2NC4/+p0DnjdcrmtXqvS86UAUPVnn7X1Re1qvds1SdsfBU06wv6oy1iEl2mL846/4+dz25G+YiCw=="
+  "signature": "boA78jjRxAHuC979h53T2a6+ENw4EJe2n9iXgn0SduNbGbmvkLqAGvyS08HYdQEDxH7JZo1Aa73WBEvpu2EkDw=="
 }
