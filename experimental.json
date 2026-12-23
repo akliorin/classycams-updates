@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.67",
-    "notes": "Experimental 0.8.0.67: UniFi SSH Factory reset camera button in Discovery and Move here after a rejected login, with identity verification, connected/live-video protection, duplicate-reset protection, and password prompt afterward.",
-    "size": 176257430,
-    "sha256": "60361d897572e55d2463acbc5df10cc6be2ebb4b0981eae1057330e2cafb12fe"
+    "version": "0.8.0.68",
+    "notes": "Experimental development preview 0.8.0.68 (not Beta-qualified; thorough/maximum, lifecycle, and physical device checks incomplete). Adds live YOLO26/RF-DETR CPU fallback with two-frame background accelerator retry and Quick health status, three distinct face detector architectures in Vision Lab with CPU fallback and license disclosures, and site-named installed apps with seven lazy-loaded camera icon colors and cross-tab edit conflict handling.",
+    "size": 176300742,
+    "sha256": "1c627f53b83a9a98fc86917a77cc46ddd2f5aa9b6bb45433295dd1ea2b6eb61c"
   },
-  "signature": "fFohIZuIToEYoAHYbkae9HCGV/jPPqqTzAigNqxHV/mG5oOASkuzVQp9H58bwYlJs+Zp/+ql//1muB2LJPHwBw=="
+  "signature": "2e6oUzY5Eu0ZJ91n3UbnlcRSOUy25/q2EGptRdUJ48uTzQR9PBA6uwW/8QaW4DHKc0ZYEzFaWbiMMrNdg05zAQ=="
 }
