@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.73",
-    "notes": "Experimental preview (incomplete qualification; Beta qualification pending): adds rate-scaled time-based alert confirmation, Auto AI FPS (1-3 fps) and 2% zone snapping, Vision Lab editor view-scoping and SigLIP2 lookup fixes, per-model body look buckets with mixed-gallery lookalike protection, and vision-qwen35 package-test unit allowlisting.",
-    "size": 176327063,
-    "sha256": "e9f0ae6822c5928ae4ba5626b8912544dd48e6be180cf15a6dd05739ed61413c"
+    "version": "0.8.0.74",
+    "notes": "Experimental preview (incomplete qualification; Beta qualification pending): adds PTZ Aim retry patience with deferred miss error logging, optional 2026 Vision Lab models plus LoopPose-X, D-FINE-seg-L Keypoints and CIGPose-x WholeBody pose models, and model-responsibility consent in Vision Lab.",
+    "size": 176759520,
+    "sha256": "36a09c64c20fcaf00abf6623819040eb295d5df1dc14aadf5e5b2983ebd03fa5"
   },
-  "signature": "4z/ZY2ErPCgQrxctiqBCIX1Uadw9Dxb6y7vrVb0f8gWIQZuExcL8Gwo6/wpl3Gtbt1LNqBBsvcUK34L+oHtbCg=="
+  "signature": "zJkXHr+T75psKvAW+f+Wl9QIvyFwHf+NBARM7Eb6wQDiKibFAGMl2QxLnS4ODK/dCKeAFfc1LamPrF/CC9fkDw=="
 }
