@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.62",
-    "notes": "Experimental preview (not Beta-qualified): unified reversible identity engine (Off by default), Intelligence menu, picture-based visit naming, consolidated Settings & Vision Lab Setup/Picture quality tabs, Fight check, and per-camera alert schedules.",
-    "size": 176253416,
-    "sha256": "3575809e68e238ffdbb5e2a62c4f3372a1dcbb9c66440912fc45e999a964b0e1"
+    "version": "0.8.0.63",
+    "notes": "Experimental preview (not Beta-qualified): schedule identity decisions on recorders without optional face/body models, fix storage Row serialization in picture comparisons, and keep disabled worker ticks read-only while preserving Off alert-note cleanup.",
+    "size": 176254083,
+    "sha256": "cb9b696e0141454e76a2d3e7c1f71126ae0b4daa33904339e38a7a27910baf4e"
   },
-  "signature": "PDXyi0Ce+NSZyxLpBBuLYkIHjF8bE/yZIR1KIzaMbt6Ol8wTZHY4XfyBbB/I/VmTBGH46PR3+K50hSrkPEWeDQ=="
+  "signature": "W3yFRQHUG33TLPs6nmbrQl6N6tbSW9kHd/rmzWBbWfhT2OKpkfT3bIlvk0yfrW0wucbO2McNy1ngoPhG4T3GDQ=="
 }
