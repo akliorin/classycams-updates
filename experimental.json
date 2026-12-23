@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.66",
-    "notes": "Experimental 0.8.0.66: Light, Balanced, and Max Vision Lab Picture quality presets with a recorder-saved Custom slot (draft-only until Apply) and detector overload warning.",
-    "size": 176313883,
-    "sha256": "44d90fd7ea0744b01213da54f5df4219c16d4bd421dc04b073a7895154134991"
+    "version": "0.8.0.67",
+    "notes": "Experimental 0.8.0.67: UniFi SSH Factory reset camera button in Discovery and Move here after a rejected login, with identity verification, connected/live-video protection, duplicate-reset protection, and password prompt afterward.",
+    "size": 176257430,
+    "sha256": "60361d897572e55d2463acbc5df10cc6be2ebb4b0981eae1057330e2cafb12fe"
   },
-  "signature": "ylw6SZEq/xO75/vp4quFW8tdNdJgmccUWe1rdlA+6mXGBwi//NkThPUU0RsslOAX9ZtV4QN/DoqbEcx73PmoCg=="
+  "signature": "fFohIZuIToEYoAHYbkae9HCGV/jPPqqTzAigNqxHV/mG5oOASkuzVQp9H58bwYlJs+Zp/+ql//1muB2LJPHwBw=="
 }
