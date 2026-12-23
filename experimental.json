@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.64",
-    "notes": "Experimental preview (not Beta-qualified): broader H.264/HEVC decoder layout/depth/range mapping, non-blocking bounded GPU retry with two-frame handover, and visible decoder fallback details in Status and Quick health.",
-    "size": 176292978,
-    "sha256": "32d0f6799c14d09ded59e3c0d078a29972847a0bf09e890f4f8c1683f7be84ca"
+    "version": "0.8.0.65",
+    "notes": "Experimental 0.8.0.65: faster Intel GPU object detection with model caching, Intel VA-API scaling/encoding/motion with safe fallback, and Recorder Doctor Intel VPP hint.",
+    "size": 176319099,
+    "sha256": "b8baebf65b8df850f4aa86e139cc19fd466fe451cdc5dc72919b9125d090ff25"
   },
-  "signature": "jGlxfq/wi4GsZDJEyUTB3ikmNxlpaG6YjdF1ssokVrO19iFxgByJzC0YlVRHqAlEvtBLiMMBdkSkDxSNYonFDA=="
+  "signature": "AG7S5fEufhOwO/Xbk/ovkkZ3RAe9i1Fu4tzDbhGkYEU+Gc92MIvyHpPRhN6R3f1TC6R9bEfsA5TEBXqjekITAg=="
 }
