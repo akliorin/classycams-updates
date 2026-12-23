@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.70",
-    "notes": "Experimental development preview 0.8.0.70 (not Beta-qualified; thorough/maximum, lifecycle, and physical device checks incomplete). Removes Move here and waiting-to-move UniFi records (cleaning leftover waiting records and their saved logins at startup while leaving connected cameras untouched), skips UniFi cameras in camera transfers without exporting logins/certificates, reconnects reset UniFi cameras still in Inventory in place from Discovery, and offers Factory reset whenever a UniFi camera reports another controller.",
-    "size": 176271751,
-    "sha256": "cff4258296339b1248bd2052238e1335eec0b843bc413345685c982e333efa15"
+    "version": "0.8.0.71",
+    "notes": "Experimental preview (incomplete qualification; Beta qualification pending): adds the full Vision Lab connection editor (Live and Replay routing with draft support and advisory labels), graph-driven per-camera live check execution with optional Visual check and All agree stages, safer routing fallback and GPU pose release, and captured-check preservation across brief stream reconnects.",
+    "size": 176320837,
+    "sha256": "4822e31d8e2e46fbe830d7d244edf8528140e0f79f7e60426c73502820ccae83"
   },
-  "signature": "gxsh9NtRmE9GBLR4MPD0lShP6qdyFRz+DGPk7e0++KDqrkRqsCkFjzb8bDYR9xvXksATViZxwLyk5lMpLDQYDw=="
+  "signature": "O7s/ruTdYr8XrKkDRstOD4HVsDKf3ffrY6Tgpa9mzAGOQUixPzFoDjGAwhfbVXeBW2cfLGGwIwfa3Ci7DNDxDw=="
 }
