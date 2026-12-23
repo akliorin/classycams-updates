@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.71",
-    "notes": "Experimental preview (incomplete qualification; Beta qualification pending): adds the full Vision Lab connection editor (Live and Replay routing with draft support and advisory labels), graph-driven per-camera live check execution with optional Visual check and All agree stages, safer routing fallback and GPU pose release, and captured-check preservation across brief stream reconnects.",
-    "size": 176320837,
-    "sha256": "4822e31d8e2e46fbe830d7d244edf8528140e0f79f7e60426c73502820ccae83"
+    "version": "0.8.0.72",
+    "notes": "Experimental preview (incomplete qualification; Beta qualification pending): adds one Vision Lab stage input/output schema with a simpler Edit connections editor and Takes/Gives stage sheets, and confirms 2-of-3 object detections (alerts and Trigger-recording person holds) as soon as two hits land within the window.",
+    "size": 176331589,
+    "sha256": "48206fa7342209f26a17a113087dfa909eb8267ccd8e2ffa50ff2d7b6f0ae0ca"
   },
-  "signature": "O7s/ruTdYr8XrKkDRstOD4HVsDKf3ffrY6Tgpa9mzAGOQUixPzFoDjGAwhfbVXeBW2cfLGGwIwfa3Ci7DNDxDw=="
+  "signature": "SC1RcoYiRQYGBn29n7RZfCgDXycblkLaqlMXTvMUx32tPgoIl+pFr6r+/7xqgd18EjKdkZkaHwOhz/oxCyptBA=="
 }
