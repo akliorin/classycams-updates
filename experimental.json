@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.69",
-    "notes": "Experimental development preview 0.8.0.69 (not Beta-qualified; thorough/maximum, lifecycle, and physical device checks incomplete). Fixes UniFi cameras stuck between Discovery and Move here after removal from Inventory, stops classifying network-chip-only hosts as phantom cameras, corrects clothing colors under red/pink/purple light with steadier 1.5 s live label transitions, adds a replay-only Clothing color card in Vision Lab, and applies camera edits immediately during detector startup retry backoff.",
-    "size": 176290437,
-    "sha256": "ce17f2b5bddcaf06d70dfc898a6dfb36d19ed4ea2cc92075265eae9750c3190c"
+    "version": "0.8.0.70",
+    "notes": "Experimental development preview 0.8.0.70 (not Beta-qualified; thorough/maximum, lifecycle, and physical device checks incomplete). Removes Move here and waiting-to-move UniFi records (cleaning leftover waiting records and their saved logins at startup while leaving connected cameras untouched), skips UniFi cameras in camera transfers without exporting logins/certificates, reconnects reset UniFi cameras still in Inventory in place from Discovery, and offers Factory reset whenever a UniFi camera reports another controller.",
+    "size": 176271751,
+    "sha256": "cff4258296339b1248bd2052238e1335eec0b843bc413345685c982e333efa15"
   },
-  "signature": "6g/YDPfKYK2ks4urI6z8cf+3LxgOFnUxJUbVr/LhHlQj6tSnjKtChhOuG+4wj3GwFb+eOcidAu4Qc2lgZMBqDg=="
+  "signature": "gxsh9NtRmE9GBLR4MPD0lShP6qdyFRz+DGPk7e0++KDqrkRqsCkFjzb8bDYR9xvXksATViZxwLyk5lMpLDQYDw=="
 }
