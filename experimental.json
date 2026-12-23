@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.63",
-    "notes": "Experimental preview (not Beta-qualified): schedule identity decisions on recorders without optional face/body models, fix storage Row serialization in picture comparisons, and keep disabled worker ticks read-only while preserving Off alert-note cleanup.",
-    "size": 176254083,
-    "sha256": "cb9b696e0141454e76a2d3e7c1f71126ae0b4daa33904339e38a7a27910baf4e"
+    "version": "0.8.0.64",
+    "notes": "Experimental preview (not Beta-qualified): broader H.264/HEVC decoder layout/depth/range mapping, non-blocking bounded GPU retry with two-frame handover, and visible decoder fallback details in Status and Quick health.",
+    "size": 176292978,
+    "sha256": "32d0f6799c14d09ded59e3c0d078a29972847a0bf09e890f4f8c1683f7be84ca"
   },
-  "signature": "W3yFRQHUG33TLPs6nmbrQl6N6tbSW9kHd/rmzWBbWfhT2OKpkfT3bIlvk0yfrW0wucbO2McNy1ngoPhG4T3GDQ=="
+  "signature": "jGlxfq/wi4GsZDJEyUTB3ikmNxlpaG6YjdF1ssokVrO19iFxgByJzC0YlVRHqAlEvtBLiMMBdkSkDxSNYonFDA=="
 }
