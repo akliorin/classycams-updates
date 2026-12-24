@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.82",
-    "notes": "ClassyCams 0.8.0.82 (Experimental): Automatic Intel Vulkan setup and Vision Lab retry, accurate live GPU layer reporting and mixed-GPU fallback, and clean lock-contention approval handling. Source gates, quick tier, and Ubuntu 26.04 Docker package lifecycle passed; thorough suite had 2,167/2,168 passed (1 pre-existing static import-loop check media_tools <-> intel_gpu from Dec 22). Maximum suite, beta matrix, bundled GPL FFmpeg, and soak skipped.",
-    "size": 176833222,
-    "sha256": "58efbf1d0ec50b8570332cf125292a4449f053c84871e325499318da625482f0"
+    "version": "0.8.0.83",
+    "notes": "ClassyCams 0.8.0.83 (Experimental): Keep Live open across brief detector delays (up to 15 s) with immediate stops on errors and storage stalls, median pose cost admission, 220 ms whole-picture pose deadline, and Intel VA-API import-cycle fix. Source gates and quick tier passed; Docker package lifecycle skipped (no packaging changes; 0.8.0.82 passed Ubuntu 26.04 test-deb.sh today). Thorough/maximum suites, beta matrix, bundled GPL FFmpeg, and soak skipped.",
+    "size": 176828950,
+    "sha256": "c2651a9c265a4e2b5a91dfa2fe3647366fd8e361fc4c877a114b0b867b77509f"
   },
-  "signature": "AjQoTJgkHLQwUcmKm1T0vr+Gdk9PsBQy61wonhmUhbUH9Q6kFi7tV2feNowQTn1eZ1TiVgrjK+8e4+flB/poBA=="
+  "signature": "cLgo8hycUy636g29UMrlZ2CyHQ0lx+tblMNgB0WP0FCmS6mmJprMK6A8SS00RrORxW5aOJZvzOxatjrfkvNvDw=="
 }
