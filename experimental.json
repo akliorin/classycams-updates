@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.84",
-    "notes": "ClassyCams 0.8.0.84 (Experimental): Run Live pose beside the detector on Intel graphics with 30 s decoder rest under sustained strain and quiet GPU waits, budget Auto captions on Intel/NVIDIA GPUs with clear failure reporting before CPU fallback checks, and keep same-day person recognition steady across crossings and lost tracks. Source gates and quick tier passed; Docker package lifecycle skipped (no packaging changes; 0.8.0.82 passed Ubuntu 26.04 test-deb.sh today). Thorough/maximum suites, beta matrix, bundled GPL FFmpeg, and soak skipped.",
-    "size": 176840733,
-    "sha256": "2a5d98fdd46fe2f71a37f2bdef6ec48c552253f73b3315c8652fefc87690dc97"
+    "version": "0.8.0.85",
+    "notes": "Steadier Live boxes and skeletons under load, improved mixed-light clothing colors, and per-device vision failure diagnostics.",
+    "size": 176852061,
+    "sha256": "434344aa29216333fbd2d056bd64ab1213f7be61be337e0d0b4da76af43c6802"
   },
-  "signature": "Yhk1hgwMVcKS5ZnYVRsl4Tggwq6NipBRkFRXgI81CT9XyHpPj0cqcm1CyluN0+NH+fd9qpfHKQpJHIuhMUgiCg=="
+  "signature": "s+wvR+JCNCi44uF+cUgxChvT1AqCm+z8BRNCa9I8vEyFAYVBC5cS5k0sYpj4lQsbTNaFUuR4lZneDIWAg3HICQ=="
 }
