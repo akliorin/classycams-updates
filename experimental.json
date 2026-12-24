@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.87",
-    "notes": "Steady GRAIN zoom sweep, NVIDIA worker Live pose beside detection, aligned buffered skeletons, sustained auto-FPS checks, and aging saved looks.",
-    "size": 176880441,
-    "sha256": "d88b7a488e9e4d7e884842be278f1c48ee4859b3182c3f78cbb6eda8c2bfa6e2"
+    "version": "0.8.0.88",
+    "notes": "Responsive event search totals, clean shutdown and error diagnostics without query text, and 16-day saved clothing look aging and cleanup.",
+    "size": 176858486,
+    "sha256": "04a844cb839888c14c87826b8266553ea1c43837d306a2972524c53e9123f152"
   },
-  "signature": "Hlo3E3wtdn95l90MmkytDkx5QdjOdjU8mvUT1R0BOnPRQbY8qZW072jCy+vdj8Ho20loWUWPIF/n1H6UdU04DQ=="
+  "signature": "umjPxe15Skhix6GnycShMrHH5vDnWnVzPp0HD0QsBUopo3aGZ1o/DiyfxSlJlggk06EmGdYxTv0YwqAHJszRBA=="
 }
