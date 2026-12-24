@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.81",
-    "notes": "ClassyCams 0.8.0.81 (Experimental): Single-decoder Live Pose for slow cameras, steadier postures and detection areas, YOLO26s/m-pose, Intel Vulkan vision offload and live layer reporting. Incomplete qualification (quick tier and source gates only; Docker package lifecycle, thorough/maximum suites, beta matrix, bundled GPL FFmpeg, and soak skipped).",
-    "size": 176835370,
-    "sha256": "b302f23d9d204f9b7daf25007a1e0bbcc3d5ffc1a69eb416aa4121d877965c3d"
+    "version": "0.8.0.82",
+    "notes": "ClassyCams 0.8.0.82 (Experimental): Automatic Intel Vulkan setup and Vision Lab retry, accurate live GPU layer reporting and mixed-GPU fallback, and clean lock-contention approval handling. Source gates, quick tier, and Ubuntu 26.04 Docker package lifecycle passed; thorough suite had 2,167/2,168 passed (1 pre-existing static import-loop check media_tools <-> intel_gpu from Dec 22). Maximum suite, beta matrix, bundled GPL FFmpeg, and soak skipped.",
+    "size": 176833222,
+    "sha256": "58efbf1d0ec50b8570332cf125292a4449f053c84871e325499318da625482f0"
   },
-  "signature": "YSLB7sMbCUixXiWTGklVgxyiWYtkQHvfDohrfJFJMfUL6AVsOBy0XGKA9UOiNogKsQSQr1m12C5D6z7wiWyPBA=="
+  "signature": "AjQoTJgkHLQwUcmKm1T0vr+Gdk9PsBQy61wonhmUhbUH9Q6kFi7tV2feNowQTn1eZ1TiVgrjK+8e4+flB/poBA=="
 }
