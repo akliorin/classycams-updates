@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.80",
-    "notes": "Experimental 0.8.0.80: Live Pose continuity during expanded-camera startup and brief isolated recording storage I/O stalls (keeping warm GPU pose within lower budget while hard pressure still yields immediately), omitted missing pose captions, and clean model-switch resets for pose cost estimates, Fight check scores/latencies, and displayed cutoff. Quick source verification and Ubuntu 26.04 Docker lifecycle test passed; manual acceptance remains pending.",
-    "size": 176794220,
-    "sha256": "24dcc9fd7752003318acf24b717bba67c421d35a2e03a4d47cb440f5c3b48d0a"
+    "version": "0.8.0.81",
+    "notes": "ClassyCams 0.8.0.81 (Experimental): Single-decoder Live Pose for slow cameras, steadier postures and detection areas, YOLO26s/m-pose, Intel Vulkan vision offload and live layer reporting. Incomplete qualification (quick tier and source gates only; Docker package lifecycle, thorough/maximum suites, beta matrix, bundled GPL FFmpeg, and soak skipped).",
+    "size": 176835370,
+    "sha256": "b302f23d9d204f9b7daf25007a1e0bbcc3d5ffc1a69eb416aa4121d877965c3d"
   },
-  "signature": "X3pwi91ffBzv3B1FBu2D6dbyugS5QlKFmDBjudTFPtnPZJw5D5tr6UTZ+D/jkZ/MtqacvNPaRg7oejvWfEIcDg=="
+  "signature": "YSLB7sMbCUixXiWTGklVgxyiWYtkQHvfDohrfJFJMfUL6AVsOBy0XGKA9UOiNogKsQSQr1m12C5D6z7wiWyPBA=="
 }
