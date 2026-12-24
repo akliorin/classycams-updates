@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.85",
-    "notes": "Steadier Live boxes and skeletons under load, improved mixed-light clothing colors, and per-device vision failure diagnostics.",
-    "size": 176852061,
-    "sha256": "434344aa29216333fbd2d056bd64ab1213f7be61be337e0d0b4da76af43c6802"
+    "version": "0.8.0.87",
+    "notes": "Steady GRAIN zoom sweep, NVIDIA worker Live pose beside detection, aligned buffered skeletons, sustained auto-FPS checks, and aging saved looks.",
+    "size": 176880441,
+    "sha256": "d88b7a488e9e4d7e884842be278f1c48ee4859b3182c3f78cbb6eda8c2bfa6e2"
   },
-  "signature": "s+wvR+JCNCi44uF+cUgxChvT1AqCm+z8BRNCa9I8vEyFAYVBC5cS5k0sYpj4lQsbTNaFUuR4lZneDIWAg3HICQ=="
+  "signature": "Hlo3E3wtdn95l90MmkytDkx5QdjOdjU8mvUT1R0BOnPRQbY8qZW072jCy+vdj8Ho20loWUWPIF/n1H6UdU04DQ=="
 }
