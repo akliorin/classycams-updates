@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.79",
-    "notes": "Experimental 0.8.0.79: Cameras in the same room setting in Vision Lab Setup, two-camera same-stay naming and face eye-spacing explanation, same-room camera support with automatic reflection detection, and honest idle/failing AI model status with slow CPU caption warnings and full-size caption tests. Quick source verification and Ubuntu 26.04 Docker lifecycle test passed; manual acceptance remains pending.",
-    "size": 176846933,
-    "sha256": "e702e77ef4c0b9314334281a8c662b2836be2045dcf3fbf6ea912777f2e7958e"
+    "version": "0.8.0.80",
+    "notes": "Experimental 0.8.0.80: Live Pose continuity during expanded-camera startup and brief isolated recording storage I/O stalls (keeping warm GPU pose within lower budget while hard pressure still yields immediately), omitted missing pose captions, and clean model-switch resets for pose cost estimates, Fight check scores/latencies, and displayed cutoff. Quick source verification and Ubuntu 26.04 Docker lifecycle test passed; manual acceptance remains pending.",
+    "size": 176794220,
+    "sha256": "24dcc9fd7752003318acf24b717bba67c421d35a2e03a4d47cb440f5c3b48d0a"
   },
-  "signature": "nel5NXt51vKfDehxLg+K7JA8AJ6wa4snPSwhgx10jgO7p6s1aloAGQdc5tI0KJmo47wgdh/cQC7vU/a9v5zCAA=="
+  "signature": "X3pwi91ffBzv3B1FBu2D6dbyugS5QlKFmDBjudTFPtnPZJw5D5tr6UTZ+D/jkZ/MtqacvNPaRg7oejvWfEIcDg=="
 }
