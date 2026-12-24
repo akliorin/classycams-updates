@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.77",
-    "notes": "Per-camera AI FPS overrides, sortable AI models table & Quick Health summary, caption startup & NVIDIA-only GPU fix, classycamctl tab completion (Experimental; quick + Ubuntu 26.04 Docker lifecycle tested; Beta qualification pending).",
-    "size": 176805239,
-    "sha256": "1ec78c9e03ebc3d0b4f1d42734186951984a219f628df86577a659c03d6b978b"
+    "version": "0.8.0.78",
+    "notes": "Experimental 0.8.0.78: Find and download optional Vision Lab models from Hugging Face, Automatic AI speed 2-4 fps floor with anti-seesaw pacing, Live default Static hidden boxes, and mixed-light clothing color naming with a Live card. Quick source verification and Ubuntu 26.04 Docker lifecycle test passed; manual acceptance remains pending.",
+    "size": 176771344,
+    "sha256": "8c72d3e6128bf81d7c7087b257b090de5b6ae99c3e47616c510357faf860d8a3"
   },
-  "signature": "/yK2e5jBMClVdX0iQm7OJ+8Dr975k1MKsxUeO2wdywEy0Jq51/oE7VZbWArkJV4dXOaUcqTJLSNnIERBGi+1DQ=="
+  "signature": "mPmNea2n4CoIOeTBaI/rRGdGvlp2bjy6wOigcN5tME0MjG8kIm35NFGCJBa0Jdp+4d5piuSioANr7XD6HWu6Dw=="
 }
