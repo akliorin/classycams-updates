@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.78",
-    "notes": "Experimental 0.8.0.78: Find and download optional Vision Lab models from Hugging Face, Automatic AI speed 2-4 fps floor with anti-seesaw pacing, Live default Static hidden boxes, and mixed-light clothing color naming with a Live card. Quick source verification and Ubuntu 26.04 Docker lifecycle test passed; manual acceptance remains pending.",
-    "size": 176771344,
-    "sha256": "8c72d3e6128bf81d7c7087b257b090de5b6ae99c3e47616c510357faf860d8a3"
+    "version": "0.8.0.79",
+    "notes": "Experimental 0.8.0.79: Cameras in the same room setting in Vision Lab Setup, two-camera same-stay naming and face eye-spacing explanation, same-room camera support with automatic reflection detection, and honest idle/failing AI model status with slow CPU caption warnings and full-size caption tests. Quick source verification and Ubuntu 26.04 Docker lifecycle test passed; manual acceptance remains pending.",
+    "size": 176846933,
+    "sha256": "e702e77ef4c0b9314334281a8c662b2836be2045dcf3fbf6ea912777f2e7958e"
   },
-  "signature": "mPmNea2n4CoIOeTBaI/rRGdGvlp2bjy6wOigcN5tME0MjG8kIm35NFGCJBa0Jdp+4d5piuSioANr7XD6HWu6Dw=="
+  "signature": "nel5NXt51vKfDehxLg+K7JA8AJ6wa4snPSwhgx10jgO7p6s1aloAGQdc5tI0KJmo47wgdh/cQC7vU/a9v5zCAA=="
 }
