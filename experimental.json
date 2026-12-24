@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.76",
-    "notes": "Experimental preview (incomplete qualification; Beta qualification pending): fixes Intel VA-API hardware scaling before download, GPU/NPU OpenVINO compilation without NUM_STREAMS, persistent OpenVINO cache with dynamic pose input pinning, bounded MotionWorker VA-API retry, and in-place Auto AI FPS pacing without FFmpeg restarts.",
-    "size": 176781409,
-    "sha256": "4fe3f3cce7b11b38556f6a83b27ca27bed6c5a6f1e6f2e46541f9a146783f6f0"
+    "version": "0.8.0.77",
+    "notes": "Per-camera AI FPS overrides, sortable AI models table & Quick Health summary, caption startup & NVIDIA-only GPU fix, classycamctl tab completion (Experimental; quick + Ubuntu 26.04 Docker lifecycle tested; Beta qualification pending).",
+    "size": 176805239,
+    "sha256": "1ec78c9e03ebc3d0b4f1d42734186951984a219f628df86577a659c03d6b978b"
   },
-  "signature": "boA78jjRxAHuC979h53T2a6+ENw4EJe2n9iXgn0SduNbGbmvkLqAGvyS08HYdQEDxH7JZo1Aa73WBEvpu2EkDw=="
+  "signature": "/yK2e5jBMClVdX0iQm7OJ+8Dr975k1MKsxUeO2wdywEy0Jq51/oE7VZbWArkJV4dXOaUcqTJLSNnIERBGi+1DQ=="
 }
