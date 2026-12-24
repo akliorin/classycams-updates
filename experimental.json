@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.88",
-    "notes": "Responsive event search totals, clean shutdown and error diagnostics without query text, and 16-day saved clothing look aging and cleanup.",
-    "size": 176858486,
-    "sha256": "04a844cb839888c14c87826b8266553ea1c43837d306a2972524c53e9123f152"
+    "version": "0.8.0.90",
+    "notes": "Live boxes and skeletons stay aligned with their video frames, and the last fresh box appears when the camera goes quiet. Experimental build with qualification pending.",
+    "size": 176874442,
+    "sha256": "d7a03b9e8f2b8ed8221dfa2556a005223b23d83a69cfcba4e495a363989d752a"
   },
-  "signature": "umjPxe15Skhix6GnycShMrHH5vDnWnVzPp0HD0QsBUopo3aGZ1o/DiyfxSlJlggk06EmGdYxTv0YwqAHJszRBA=="
+  "signature": "p8D/hwxZ3hcjWh9+YdD0v3xttujEUEj4y9yq9KCgZecBZpb6OSgJ0MWaK05uNORdRTd3/iEPtnLU1xnWMizlAA=="
 }
