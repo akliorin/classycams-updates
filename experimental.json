@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.90",
-    "notes": "Live boxes and skeletons stay aligned with their video frames, and the last fresh box appears when the camera goes quiet. Experimental build with qualification pending.",
-    "size": 176874442,
-    "sha256": "d7a03b9e8f2b8ed8221dfa2556a005223b23d83a69cfcba4e495a363989d752a"
+    "version": "0.8.0.91",
+    "notes": "Event Search retired, Faces moved to Intelligence, connection tests moved to Settings, and planned stops or empty probes stop counting as crashes. Experimental build with qualification pending.",
+    "size": 176830866,
+    "sha256": "3269f92c40fc84237602fdadeae92ad4d006006e9a87c334b42664fd2eaedf69"
   },
-  "signature": "p8D/hwxZ3hcjWh9+YdD0v3xttujEUEj4y9yq9KCgZecBZpb6OSgJ0MWaK05uNORdRTd3/iEPtnLU1xnWMizlAA=="
+  "signature": "JMiylHVoRZtJXj6B4g0xu8y8ApwUKRYJvc17LGpjt7UcjokeJ+NbiAzBeo4NkI+iFZw1pzThoPN2s9rnUa38AA=="
 }
