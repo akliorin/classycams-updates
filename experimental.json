@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.92",
-    "notes": "Experimental 0.8.0.92: quieter still objects & marked dummies, Live PiP with sign-out guards, and all-stage Hugging Face ONNX/OpenVINO model downloads with isolated body embeddings.",
-    "size": 176883106,
-    "sha256": "23ebf15c67489a65e30f2523cee6f9c0e71006ca01196e1c4001c0e22f8d3218"
+    "version": "0.8.0.93",
+    "notes": "Experimental 0.8.0.93 (unqualified preview): clothing color now defaults to off across live detection and Replay Lab, stale or duplicate AI workers are prevented and safely stoppable from Status -> AI models, and hybrid GPU+CPU caption RAM budgeting credits discrete GPU offload with calibrated measurements. Full qualification and Beta promotion remain pending.",
+    "size": 176871398,
+    "sha256": "52e90ed8df4d7a61cbfd53526a7fb3bbfca2657297169a479d178281c2e0110b"
   },
-  "signature": "IghSOr4vzN6YbzZyIzgGcinYw2KjwZy8n/HnaT5Y94cMgtT08dCvC+lO2IAPWN5GimmXQ0hHsnrRsnCwvQsDAg=="
+  "signature": "p/ELPq2lPAqsj6rD7nJ1i/faPQmPKsHCBzeqpXgWYhKeA8ldIGNUDI5+HxqadF65sZ3r9DnhRvrX3ABKOGhLDw=="
 }
