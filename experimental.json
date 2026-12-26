@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.96",
-    "notes": "Experimental 0.8.0.96 (unqualified preview): fixes Playback Compare GPU deferral black screens, WebKit speed-change lockups, and 4x dual-4K sync, removes day/night view_changed wedging while preserving obstructed-lens and PTZ-turn protection, and stops isolated light shifts from counting as sustained motion. Full qualification and Beta promotion remain pending.",
-    "size": 176875404,
-    "sha256": "d451a99cb6d95119b70423274eb91b86a9623808327128a0573bf9b6d4a59edd"
+    "version": "0.8.0.97",
+    "notes": "Experimental 0.8.0.97 (unqualified preview): auto-budgets GGUF vision model VRAM from model headers, keeps oversized output heads in system RAM when VRAM is tight, and steps down GPU layers or falls back to CPU cleanly on startup reserve aborts. Full qualification and Beta promotion remain pending.",
+    "size": 176865787,
+    "sha256": "17ea787c651a1d17e9f16bc5713b32a4fd1580dc1035bffad41de000dea0307c"
   },
-  "signature": "OlBwnT8DspJ+LfWNikeaeNbcq1ZjRS5gjeKnm3KYrVLqoapMttcb6nEoFBx9Wlj8YNVIfbO2UajUPnRlxfqVBQ=="
+  "signature": "q/dh/3yI6JEOt0n+3RAC8doB3TH2S6jK2/X7jrLmceKGeebZ/XYVigxkxq1h/z9ZbpWuYv0C+NQQuGvQPKYRDw=="
 }
