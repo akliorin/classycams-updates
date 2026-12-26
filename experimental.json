@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.101",
-    "notes": "ClassyCams 0.8.0.101 Experimental: recorder-timezone alignment for Playback, Live rewind, and Alerts; faster UniFi PTZ with smooth pinch zoom and WebRTC TCP fallback; cleaner returning-person grouping, couch return handling, and head-as-cat filtering; snapshot-planned identity updates with new SQLite indexes; uncapped Vision Lab search pagination and accurate model status; and VFR joined-export verification diagnostics.",
-    "size": 176906137,
-    "sha256": "26904e284cd91c084557f7525e127f97b9619c42af402122dfb69dde72e6e40b"
+    "version": "0.8.0.102",
+    "notes": "ClassyCams 0.8.0.102 Experimental: measured AI capacity and contention-based yielding (optional AI proceeds on busy hosts while recording and detection keep up); learned recorder memory reserves and Live FFmpeg conversion sizing across NVENC, VAAPI, and CPU with spare-core thread scaling and negotiated CUDA tensor budgets; Hugging Face added face models accepted in person matching; and quiet handling of deferred visual-caption waits.",
+    "size": 176892360,
+    "sha256": "b4522904bccb7b266cf5ef101fab23de10a7833de99c908a5f015c1e211d63a4"
   },
-  "signature": "wdYU2SoM5ktoTgsdd7ZDwPlq5U7GPhGag/0TH18MphoYIao1upK5lcgTtb5HLdDxF2nG3UjX79NUFFTTM565Bw=="
+  "signature": "zKgno4Z13LgcCgVuij5RTrEMvRx34icUOOHwmGTEGl5kFmiOMFnRPxlWbD/7fMhBpDjSGC3V+BzKpbC0wXXzCQ=="
 }
