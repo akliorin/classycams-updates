@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.99",
-    "notes": "Experimental 0.8.0.99 (unqualified preview): absorbs RTSP camera clock jumps and 32-bit RTP timestamp rollovers across go2rtc copy-remux/transcode templates and continuous/alert recording while keeping brief camera pauses intact. Full qualification and Beta promotion remain pending.",
-    "size": 176884289,
-    "sha256": "68e273b53ea6be61fb2b50f00a6e11fd68b2e04e88f1728a762b07db7558fb3b"
+    "version": "0.8.0.100",
+    "notes": "Experimental 0.8.0.100 (unqualified preview): adopts model-driven AI worker sizing and live hardware RAM/VRAM/TensorRT headroom admission, all-source qualification, adaptive Auto FPS with high-rate decoder slowdown downshift and gradual Live admission, and >10 GiB local model downloads under existing reserves and checksum checks. Full qualification and Beta promotion remain pending.",
+    "size": 176887282,
+    "sha256": "6d8544e5139d390002d064ee6208ed957dd975cf94e09eac5b9351c4db9b6fe2"
   },
-  "signature": "NLyJhlwgfEbx0wBQsiPpCEWOz+tXxxj7mIJPhSebPKpwxJkPjGdb93RkhaOfQ2/58pbICT3EZnCztZJw0mwCBQ=="
+  "signature": "FEv9IUb9OH93kF7vwMZAmur33QNGVnYS1Z4WCqejyorfQ3ESycmX5deHYFY0AUahSXZwx+dO84jU5fI77xOHBw=="
 }
