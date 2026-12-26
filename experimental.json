@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.100",
-    "notes": "Experimental 0.8.0.100 (unqualified preview): adopts model-driven AI worker sizing and live hardware RAM/VRAM/TensorRT headroom admission, all-source qualification, adaptive Auto FPS with high-rate decoder slowdown downshift and gradual Live admission, and >10 GiB local model downloads under existing reserves and checksum checks. Full qualification and Beta promotion remain pending.",
-    "size": 176887282,
-    "sha256": "6d8544e5139d390002d064ee6208ed957dd975cf94e09eac5b9351c4db9b6fe2"
+    "version": "0.8.0.101",
+    "notes": "ClassyCams 0.8.0.101 Experimental: recorder-timezone alignment for Playback, Live rewind, and Alerts; faster UniFi PTZ with smooth pinch zoom and WebRTC TCP fallback; cleaner returning-person grouping, couch return handling, and head-as-cat filtering; snapshot-planned identity updates with new SQLite indexes; uncapped Vision Lab search pagination and accurate model status; and VFR joined-export verification diagnostics.",
+    "size": 176906137,
+    "sha256": "26904e284cd91c084557f7525e127f97b9619c42af402122dfb69dde72e6e40b"
   },
-  "signature": "FEv9IUb9OH93kF7vwMZAmur33QNGVnYS1Z4WCqejyorfQ3ESycmX5deHYFY0AUahSXZwx+dO84jU5fI77xOHBw=="
+  "signature": "wdYU2SoM5ktoTgsdd7ZDwPlq5U7GPhGag/0TH18MphoYIao1upK5lcgTtb5HLdDxF2nG3UjX79NUFFTTM565Bw=="
 }
