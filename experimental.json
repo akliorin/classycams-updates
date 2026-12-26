@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.94",
-    "notes": "Experimental 0.8.0.94 (unqualified preview): adds a live camera and group filter rail on Status, redesigns Recorder Doctor into Storage and AI sections with accurate writer, drive, and model fault checks, adds Major/Medium/Small impact labels in What's New and About, and polishes shared controls and layouts. Full qualification and Beta promotion remain pending.",
-    "size": 176856672,
-    "sha256": "6bb5e7ad6eac80ebdebec0ca07f119abb16d182216e02cf5389cb3634bb05cf8"
+    "version": "0.8.0.95",
+    "notes": "Experimental 0.8.0.95 (unqualified preview): switches Alerts to the Playback-style two-row camera selector, unifies Visits and Faces bulk selection and person attribution with a shared Select bar, and preserves off-page failed items across paginated retries. Full qualification and Beta promotion remain pending.",
+    "size": 176890716,
+    "sha256": "36ff46de40d3a9647ce4f15c041137a7e55bdc6516ab076000268cb3728967e4"
   },
-  "signature": "KA9Tmk5nBkPvc135NMZmaANY2RN+dvnyAEncUwJRZN/oAbJgkwlqcjG6oncW5RcXgUX4s85BO0iZLVc2Gf7LAg=="
+  "signature": "MPHSjA1IIr71vp/k/vJUbvliZzhXEp0yKxr7PYfHew9wRk/+8E7uczFkY+/6ga4ce7Fjtbn4RTI222NWhd0rDA=="
 }
