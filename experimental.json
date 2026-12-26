@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.105",
-    "notes": "ClassyCams 0.8.0.105 Experimental: identity engine repair with per-frame neighbour face ownership and per-model face references, Vision Lab five-decision rework and hardened Replay Lab, downloaded detector Apply/Replay with isolated Intel/NVIDIA PyTorch RF-DETR runtimes, Intel Xe-LP encoder row alignment, and shared-inference recovery hardening.",
-    "size": 176981795,
-    "sha256": "1fe0cdfb27eaf9d8c37869fc32a67498d152ad034222fb7b99d7016222f98d50"
+    "version": "0.8.0.106",
+    "notes": "Experimental preview (incomplete qualification): separates passers-by from stationary tracks, checks taught objects before alerts even after idle, keeps small neighbours tracking-only, tightens body/action evidence across resets, skips Gemma E4B second panel, and defaults visit picture comparison to Off.",
+    "size": 176979142,
+    "sha256": "1efb6b937afc3e2f80196da01bf7d5b5539bd11a4f7b9d7e9ae1e567bbb49a7a"
   },
-  "signature": "vIK1+FY64+/OzTDMxneezV8LIk/rOGtmfezq1idRmDMBjTLJ6vYdUiM6ZGea87cwoCAkZAmWolVZDKI038LWBg=="
+  "signature": "PHuy5rEeY3nx924fAgu1V97I/oOL3LWJe9s9ghDAWJ2k4405/c4JCPt8c+jGRT1UW82cozs12mH7sgsQ4y33AQ=="
 }
