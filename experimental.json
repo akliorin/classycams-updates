@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.102",
-    "notes": "ClassyCams 0.8.0.102 Experimental: measured AI capacity and contention-based yielding (optional AI proceeds on busy hosts while recording and detection keep up); learned recorder memory reserves and Live FFmpeg conversion sizing across NVENC, VAAPI, and CPU with spare-core thread scaling and negotiated CUDA tensor budgets; Hugging Face added face models accepted in person matching; and quiet handling of deferred visual-caption waits.",
-    "size": 176892360,
-    "sha256": "b4522904bccb7b266cf5ef101fab23de10a7833de99c908a5f015c1e211d63a4"
+    "version": "0.8.0.103",
+    "notes": "ClassyCams 0.8.0.103 Experimental: share compatible loaded pose and body Re-ID sessions across Live, body visibility, saved behavior, and person evidence with peer-credentialed broker-leased local IPC, Live priority and seamless handoffs, and shared-model attribution in Models status without duplicate weight charges.",
+    "size": 176894991,
+    "sha256": "8ba5c7bf2f44dcf7794d2b456b8c576c688c71475f20a424169764475a2faee4"
   },
-  "signature": "zKgno4Z13LgcCgVuij5RTrEMvRx34icUOOHwmGTEGl5kFmiOMFnRPxlWbD/7fMhBpDjSGC3V+BzKpbC0wXXzCQ=="
+  "signature": "RsgPnCYuvrm5xvneaiB9Hr1ACkERafwRWq1gPRtZqVFst4J7RvkUjyJyFvdezszYl5vGhyHQny17smh65EUMDw=="
 }
