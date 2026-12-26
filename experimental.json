@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.103",
-    "notes": "ClassyCams 0.8.0.103 Experimental: share compatible loaded pose and body Re-ID sessions across Live, body visibility, saved behavior, and person evidence with peer-credentialed broker-leased local IPC, Live priority and seamless handoffs, and shared-model attribution in Models status without duplicate weight charges.",
-    "size": 176894991,
-    "sha256": "8ba5c7bf2f44dcf7794d2b456b8c576c688c71475f20a424169764475a2faee4"
+    "version": "0.8.0.105",
+    "notes": "ClassyCams 0.8.0.105 Experimental: identity engine repair with per-frame neighbour face ownership and per-model face references, Vision Lab five-decision rework and hardened Replay Lab, downloaded detector Apply/Replay with isolated Intel/NVIDIA PyTorch RF-DETR runtimes, Intel Xe-LP encoder row alignment, and shared-inference recovery hardening.",
+    "size": 176981795,
+    "sha256": "1fe0cdfb27eaf9d8c37869fc32a67498d152ad034222fb7b99d7016222f98d50"
   },
-  "signature": "RsgPnCYuvrm5xvneaiB9Hr1ACkERafwRWq1gPRtZqVFst4J7RvkUjyJyFvdezszYl5vGhyHQny17smh65EUMDw=="
+  "signature": "vIK1+FY64+/OzTDMxneezV8LIk/rOGtmfezq1idRmDMBjTLJ6vYdUiM6ZGea87cwoCAkZAmWolVZDKI038LWBg=="
 }
