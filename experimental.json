@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.98",
-    "notes": "Experimental 0.8.0.98 (unqualified preview): lowers long-term detector memory use by preserving single-decoder sharing across stale camera recoveries, reclaiming idle or GPU-contended live face workers, trimming temporary heaps, keeping compatible face models with helper CPU nodes on CUDA, and pruning superseded reconnect coverage epochs. Full qualification and Beta promotion remain pending.",
-    "size": 176888446,
-    "sha256": "4e6d57ea461abb26ee09a70febca7308e9883cfdd9546bce4bd78254bf67c176"
+    "version": "0.8.0.99",
+    "notes": "Experimental 0.8.0.99 (unqualified preview): absorbs RTSP camera clock jumps and 32-bit RTP timestamp rollovers across go2rtc copy-remux/transcode templates and continuous/alert recording while keeping brief camera pauses intact. Full qualification and Beta promotion remain pending.",
+    "size": 176884289,
+    "sha256": "68e273b53ea6be61fb2b50f00a6e11fd68b2e04e88f1728a762b07db7558fb3b"
   },
-  "signature": "bXN4cX8fsE5WJy9fhVSJcG69aESRZeilzjvxBn0kQ+GJFUNnq9F5XcnX2Tvs2xoF7e3dAlm0B0sfQbf30zR0Ag=="
+  "signature": "NLyJhlwgfEbx0wBQsiPpCEWOz+tXxxj7mIJPhSebPKpwxJkPjGdb93RkhaOfQ2/58pbICT3EZnCztZJw0mwCBQ=="
 }
