@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.97",
-    "notes": "Experimental 0.8.0.97 (unqualified preview): auto-budgets GGUF vision model VRAM from model headers, keeps oversized output heads in system RAM when VRAM is tight, and steps down GPU layers or falls back to CPU cleanly on startup reserve aborts. Full qualification and Beta promotion remain pending.",
-    "size": 176865787,
-    "sha256": "17ea787c651a1d17e9f16bc5713b32a4fd1580dc1035bffad41de000dea0307c"
+    "version": "0.8.0.98",
+    "notes": "Experimental 0.8.0.98 (unqualified preview): lowers long-term detector memory use by preserving single-decoder sharing across stale camera recoveries, reclaiming idle or GPU-contended live face workers, trimming temporary heaps, keeping compatible face models with helper CPU nodes on CUDA, and pruning superseded reconnect coverage epochs. Full qualification and Beta promotion remain pending.",
+    "size": 176888446,
+    "sha256": "4e6d57ea461abb26ee09a70febca7308e9883cfdd9546bce4bd78254bf67c176"
   },
-  "signature": "q/dh/3yI6JEOt0n+3RAC8doB3TH2S6jK2/X7jrLmceKGeebZ/XYVigxkxq1h/z9ZbpWuYv0C+NQQuGvQPKYRDw=="
+  "signature": "bXN4cX8fsE5WJy9fhVSJcG69aESRZeilzjvxBn0kQ+GJFUNnq9F5XcnX2Tvs2xoF7e3dAlm0B0sfQbf30zR0Ag=="
 }
