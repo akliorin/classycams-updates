@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.95",
-    "notes": "Experimental 0.8.0.95 (unqualified preview): switches Alerts to the Playback-style two-row camera selector, unifies Visits and Faces bulk selection and person attribution with a shared Select bar, and preserves off-page failed items across paginated retries. Full qualification and Beta promotion remain pending.",
-    "size": 176890716,
-    "sha256": "36ff46de40d3a9647ce4f15c041137a7e55bdc6516ab076000268cb3728967e4"
+    "version": "0.8.0.96",
+    "notes": "Experimental 0.8.0.96 (unqualified preview): fixes Playback Compare GPU deferral black screens, WebKit speed-change lockups, and 4x dual-4K sync, removes day/night view_changed wedging while preserving obstructed-lens and PTZ-turn protection, and stops isolated light shifts from counting as sustained motion. Full qualification and Beta promotion remain pending.",
+    "size": 176875404,
+    "sha256": "d451a99cb6d95119b70423274eb91b86a9623808327128a0573bf9b6d4a59edd"
   },
-  "signature": "MPHSjA1IIr71vp/k/vJUbvliZzhXEp0yKxr7PYfHew9wRk/+8E7uczFkY+/6ga4ce7Fjtbn4RTI222NWhd0rDA=="
+  "signature": "OlBwnT8DspJ+LfWNikeaeNbcq1ZjRS5gjeKnm3KYrVLqoapMttcb6nEoFBx9Wlj8YNVIfbO2UajUPnRlxfqVBQ=="
 }
