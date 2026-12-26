@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.93",
-    "notes": "Experimental 0.8.0.93 (unqualified preview): clothing color now defaults to off across live detection and Replay Lab, stale or duplicate AI workers are prevented and safely stoppable from Status -> AI models, and hybrid GPU+CPU caption RAM budgeting credits discrete GPU offload with calibrated measurements. Full qualification and Beta promotion remain pending.",
-    "size": 176871398,
-    "sha256": "52e90ed8df4d7a61cbfd53526a7fb3bbfca2657297169a479d178281c2e0110b"
+    "version": "0.8.0.94",
+    "notes": "Experimental 0.8.0.94 (unqualified preview): adds a live camera and group filter rail on Status, redesigns Recorder Doctor into Storage and AI sections with accurate writer, drive, and model fault checks, adds Major/Medium/Small impact labels in What's New and About, and polishes shared controls and layouts. Full qualification and Beta promotion remain pending.",
+    "size": 176856672,
+    "sha256": "6bb5e7ad6eac80ebdebec0ca07f119abb16d182216e02cf5389cb3634bb05cf8"
   },
-  "signature": "p/ELPq2lPAqsj6rD7nJ1i/faPQmPKsHCBzeqpXgWYhKeA8ldIGNUDI5+HxqadF65sZ3r9DnhRvrX3ABKOGhLDw=="
+  "signature": "KA9Tmk5nBkPvc135NMZmaANY2RN+dvnyAEncUwJRZN/oAbJgkwlqcjG6oncW5RcXgUX4s85BO0iZLVc2Gf7LAg=="
 }
