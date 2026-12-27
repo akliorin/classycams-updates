@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.108",
-    "notes": "Experimental preview (incomplete qualification): pauses background vision captions briefly through short CPU/GPU spikes, lowers CPU retry threads, shares active caption grants with waiting live checks, reuses independent saved HD views before reopening recordings, hardens disputed-capture handling, and orders Vision Lab by active paths.",
-    "size": 176994935,
-    "sha256": "e853b22258f37ed7afeaf8f261948a039492404310461151fcf9442d99178ae4"
+    "version": "0.8.0.109",
+    "notes": "Experimental preview (incomplete qualification): shared Live skeletons and single-owner vision IPC (#539), adjacent-person retention and isolated daily identity planning (#537), GPU overload guardrails and pose batch=1 (#538), seamless upgrade resume (#536), one pose per picture (#535), and accurate Pose status (#534). Beta promotion remains pending manual qualification.",
+    "size": 176990599,
+    "sha256": "a9de1e8eaeaa3c83c1de88dfdbe202d8bbcad967db9e7b3a68f69e90ca7da53b"
   },
-  "signature": "bHA9BG9tZm/3UdYzemTiXV/XrMgDF+V+fSut8rGw2xXqaLCUWmRoEh7GxpN4aaD+LGWDyipXu1s2ua5gbK+BBg=="
+  "signature": "ujmeqKOIO6P/99q+4ZYPEq2dpNfGtGGJK3ejmvDRtKOxbdBc0lDEg25N9nW+72/f9iOjvrSaAEDBWakVyWKIAA=="
 }
