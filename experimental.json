@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.107",
-    "notes": "Experimental preview (incomplete qualification): protects active Replay Lab and model-test workers from stale-worker cleanup, improves worker exit detection, and reports loaded body, face-finder, and face-identity runtimes and fallbacks in Replay Lab.",
-    "size": 177003896,
-    "sha256": "e9326824e89d50290d30c5fa92fcaae74376c44c284180d8bb4cdfba3c9262e3"
+    "version": "0.8.0.108",
+    "notes": "Experimental preview (incomplete qualification): pauses background vision captions briefly through short CPU/GPU spikes, lowers CPU retry threads, shares active caption grants with waiting live checks, reuses independent saved HD views before reopening recordings, hardens disputed-capture handling, and orders Vision Lab by active paths.",
+    "size": 176994935,
+    "sha256": "e853b22258f37ed7afeaf8f261948a039492404310461151fcf9442d99178ae4"
   },
-  "signature": "kfj1LHzuGVB1psXAQ2jW0eQ8Wkh7SHeE0h47oNCb7clYmKyr9Y45V+knuRTx4e4kHtOaFe5xCsAv4VUynDLeAA=="
+  "signature": "bHA9BG9tZm/3UdYzemTiXV/XrMgDF+V+fSut8rGw2xXqaLCUWmRoEh7GxpN4aaD+LGWDyipXu1s2ua5gbK+BBg=="
 }
