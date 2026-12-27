@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.118",
-    "notes": "Experimental preview 0.8.0.118: Measure all GGUF shards for accurate multi-part VRAM estimates, preserve delayed first-pass Vision Lab searches, and label blocked versions unavailable. Beta promotion remains pending manual qualification.",
-    "size": 177050870,
-    "sha256": "a8880cf8109c58dfe77abb297ddb5fac9846f6ca7769282b84a24d606e1ab7ff"
+    "version": "0.8.0.119",
+    "notes": "Experimental preview 0.8.0.119: Automatic Safetensors across all eight Vision Lab stages via an opt-in pinned PyTorch runtime with strict offline file verification and preserved existing model selections. Beta promotion remains pending manual qualification.",
+    "size": 177072358,
+    "sha256": "9acf681910b915d0b4dd1c1d7dc7532c852fa906b393426d3d13dd35a0d2ef25"
   },
-  "signature": "8FdjphAwzmgnrYBdL8f+7j/2iGZHtm383NdsYBpsmDqPux5QSAknVaXOPXTIyY4Rvwdqmu/j/yH2CU//odseAg=="
+  "signature": "6FQP2dZPxWMTTfv5x5kx8CmrPy1Mrwhc0F+2VVqBzkXY9JtK26nugZyFR9gCEhhoR4Rn+hRgx0HHL+frLh2LDg=="
 }
