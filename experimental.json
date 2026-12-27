@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.106",
-    "notes": "Experimental preview (incomplete qualification): separates passers-by from stationary tracks, checks taught objects before alerts even after idle, keeps small neighbours tracking-only, tightens body/action evidence across resets, skips Gemma E4B second panel, and defaults visit picture comparison to Off.",
-    "size": 176979142,
-    "sha256": "1efb6b937afc3e2f80196da01bf7d5b5539bd11a4f7b9d7e9ae1e567bbb49a7a"
+    "version": "0.8.0.107",
+    "notes": "Experimental preview (incomplete qualification): protects active Replay Lab and model-test workers from stale-worker cleanup, improves worker exit detection, and reports loaded body, face-finder, and face-identity runtimes and fallbacks in Replay Lab.",
+    "size": 177003896,
+    "sha256": "e9326824e89d50290d30c5fa92fcaae74376c44c284180d8bb4cdfba3c9262e3"
   },
-  "signature": "PHuy5rEeY3nx924fAgu1V97I/oOL3LWJe9s9ghDAWJ2k4405/c4JCPt8c+jGRT1UW82cozs12mH7sgsQ4y33AQ=="
+  "signature": "kfj1LHzuGVB1psXAQ2jW0eQ8Wkh7SHeE0h47oNCb7clYmKyr9Y45V+knuRTx4e4kHtOaFe5xCsAv4VUynDLeAA=="
 }
