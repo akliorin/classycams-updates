@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.112",
-    "notes": "Experimental preview (incomplete qualification): Replay Live-priority yielding before dispatch with completed replies kept and ownership-based scheduled face status (#542), plus independent TensorRT FP16 preparation, isolated cache, selective rollback (--stage pose) and live engine reporting for pose models (#543). Beta promotion remains pending manual qualification.",
-    "size": 177057644,
-    "sha256": "3b7fc9cd137e8afd277ab965f09d3a308b0f7a93ed9303eb0a570b2ce24ac2c1"
+    "version": "0.8.0.113",
+    "notes": "Experimental preview 0.8.0.113: Replay Live-priority recovery and accurate wait timing, detector-worker GPU pressure isolation, and automatic verified TensorRT defaults with ViT-Tiny body matching.",
+    "size": 177061348,
+    "sha256": "0eee627e512d4644193baf9be21596b2e4437e1107a5191038d2746ca0f79945"
   },
-  "signature": "oeo+cGCIuZxIG+xBIzTU8KOfLPVWoiu5YElGitB3sc9ISpik5mnKfoVbrlznuWzYbq321baKLnCKJ8sRgPFrDg=="
+  "signature": "Zop2DnM1EdxXyo1cS5wI8T+1ymUyr2tIyMENqpMA0KO7oEvZw2EngnM3xVBsTzG/NPUNqV3s3XsGkdc26CQRDw=="
 }
