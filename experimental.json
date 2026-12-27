@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.116",
-    "notes": "Experimental preview 0.8.0.116: Keep taught objects quiet after a camera shift and screen recorded Pipeline and Behavior Replay detections before tracking while leaving Compare and uploads unchanged. Beta promotion remains pending manual qualification.",
-    "size": 177020467,
-    "sha256": "687b506a92dcd23170639f19dde09b7b1a816b9d86835471b97405052eb0e414"
+    "version": "0.8.0.117",
+    "notes": "Experimental preview 0.8.0.117: Open all eight Vision Lab model searches to broad public Hugging Face queries with package, task, and access disclosures, unified GGUF version matching without arbitrary part-count or quantization-suffix caps, and an optional recorder-compatible file filter. Beta promotion remains pending manual qualification.",
+    "size": 177046641,
+    "sha256": "7bc8448838b6cad2091e716fc600e5ba862742cd883e1b3e3da9696f5707573a"
   },
-  "signature": "s4ABcAvD7TIZwpjUQzQyMvEI2CfixuU812WV5+vPh7FRtJDf6Rodb9Q71OtF6HksThRrV5iVTcp0m3Lxx3EgCA=="
+  "signature": "V/wf7YL129U7bB//YlQv1sXWZsc8fPevkp0HZnOsxfJzJlfqtHIIczXDPWHuCuMCF1FivyDiVmWUG3PC2VDTDA=="
 }
