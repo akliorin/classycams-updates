@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.115",
-    "notes": "Experimental preview 0.8.0.115: Wait out transient CPU/GPU contention before starting Replay stages while preserving hard refusals, cancellations, benchmark priority, and Auto CPU fallback.",
-    "size": 177072092,
-    "sha256": "cc0cb053d2262ecdd0d434112b053c9429a49a4b6fe389dfd3d38ab8d3d82e7a"
+    "version": "0.8.0.116",
+    "notes": "Experimental preview 0.8.0.116: Keep taught objects quiet after a camera shift and screen recorded Pipeline and Behavior Replay detections before tracking while leaving Compare and uploads unchanged. Beta promotion remains pending manual qualification.",
+    "size": 177020467,
+    "sha256": "687b506a92dcd23170639f19dde09b7b1a816b9d86835471b97405052eb0e414"
   },
-  "signature": "nN6s4Bqds8TACKjLWsKJyZJmJd2Yb0/1yjfTOpEFY5zKe1XZRjEz7j8cjhMgABaxIWMG4Ig4ouk3vRQV050VAg=="
+  "signature": "s4ABcAvD7TIZwpjUQzQyMvEI2CfixuU812WV5+vPh7FRtJDf6Rodb9Q71OtF6HksThRrV5iVTcp0m3Lxx3EgCA=="
 }
