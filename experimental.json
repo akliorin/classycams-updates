@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.109",
-    "notes": "Experimental preview (incomplete qualification): shared Live skeletons and single-owner vision IPC (#539), adjacent-person retention and isolated daily identity planning (#537), GPU overload guardrails and pose batch=1 (#538), seamless upgrade resume (#536), one pose per picture (#535), and accurate Pose status (#534). Beta promotion remains pending manual qualification.",
-    "size": 176990599,
-    "sha256": "a9de1e8eaeaa3c83c1de88dfdbe202d8bbcad967db9e7b3a68f69e90ca7da53b"
+    "version": "0.8.0.111",
+    "notes": "Experimental preview (incomplete qualification): single-owner model residency, Replay borrowing, safe fallback/repair, and measured CPU replicas (#540), plus opt-in precompiled NVIDIA TensorRT FP16 detection with CUDA fallback and separate timing histories (#541), and refreshed packaged copyright notice checksum for the optional TensorRT notice. Beta promotion remains pending manual qualification.",
+    "size": 177023516,
+    "sha256": "bc27204429a2beff9a8e3a764487950f8bb01b0eb3d60c15d0dc38c4d75e1bd5"
   },
-  "signature": "ujmeqKOIO6P/99q+4ZYPEq2dpNfGtGGJK3ejmvDRtKOxbdBc0lDEg25N9nW+72/f9iOjvrSaAEDBWakVyWKIAA=="
+  "signature": "7nFZy2zHsgc1fMjO10aQgkdnd4xwht3wTA8lmCeJD4oDLqYSrMLOInSXD+BiS7wLsr7jmbzYb5GogWcHp3HPDQ=="
 }
