@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.111",
-    "notes": "Experimental preview (incomplete qualification): single-owner model residency, Replay borrowing, safe fallback/repair, and measured CPU replicas (#540), plus opt-in precompiled NVIDIA TensorRT FP16 detection with CUDA fallback and separate timing histories (#541), and refreshed packaged copyright notice checksum for the optional TensorRT notice. Beta promotion remains pending manual qualification.",
-    "size": 177023516,
-    "sha256": "bc27204429a2beff9a8e3a764487950f8bb01b0eb3d60c15d0dc38c4d75e1bd5"
+    "version": "0.8.0.112",
+    "notes": "Experimental preview (incomplete qualification): Replay Live-priority yielding before dispatch with completed replies kept and ownership-based scheduled face status (#542), plus independent TensorRT FP16 preparation, isolated cache, selective rollback (--stage pose) and live engine reporting for pose models (#543). Beta promotion remains pending manual qualification.",
+    "size": 177057644,
+    "sha256": "3b7fc9cd137e8afd277ab965f09d3a308b0f7a93ed9303eb0a570b2ce24ac2c1"
   },
-  "signature": "7nFZy2zHsgc1fMjO10aQgkdnd4xwht3wTA8lmCeJD4oDLqYSrMLOInSXD+BiS7wLsr7jmbzYb5GogWcHp3HPDQ=="
+  "signature": "oeo+cGCIuZxIG+xBIzTU8KOfLPVWoiu5YElGitB3sc9ISpik5mnKfoVbrlznuWzYbq321baKLnCKJ8sRgPFrDg=="
 }
