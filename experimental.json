@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.114",
-    "notes": "Experimental preview 0.8.0.114: Opt-in Pascal TensorRT 8.6 runtime profile (pascal-trt) for full-precision acceleration on GTX 10-series GPUs.",
-    "size": 177049726,
-    "sha256": "e60421da30a1236d7e16615f2e0615d27e1c85e3572d431d17351453f417e55b"
+    "version": "0.8.0.115",
+    "notes": "Experimental preview 0.8.0.115: Wait out transient CPU/GPU contention before starting Replay stages while preserving hard refusals, cancellations, benchmark priority, and Auto CPU fallback.",
+    "size": 177072092,
+    "sha256": "cc0cb053d2262ecdd0d434112b053c9429a49a4b6fe389dfd3d38ab8d3d82e7a"
   },
-  "signature": "pAaIpuwyGhv9S0KcvGIGLUyunDHWtmHh23n5eYkWjvM6SIrM0FA3m+DjhZ4j2zbkXFDYCpKCY0TEwCc0Wr0yCQ=="
+  "signature": "nN6s4Bqds8TACKjLWsKJyZJmJd2Yb0/1yjfTOpEFY5zKe1XZRjEz7j8cjhMgABaxIWMG4Ig4ouk3vRQV050VAg=="
 }
