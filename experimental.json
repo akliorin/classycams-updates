@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.113",
-    "notes": "Experimental preview 0.8.0.113: Replay Live-priority recovery and accurate wait timing, detector-worker GPU pressure isolation, and automatic verified TensorRT defaults with ViT-Tiny body matching.",
-    "size": 177061348,
-    "sha256": "0eee627e512d4644193baf9be21596b2e4437e1107a5191038d2746ca0f79945"
+    "version": "0.8.0.114",
+    "notes": "Experimental preview 0.8.0.114: Opt-in Pascal TensorRT 8.6 runtime profile (pascal-trt) for full-precision acceleration on GTX 10-series GPUs.",
+    "size": 177049726,
+    "sha256": "e60421da30a1236d7e16615f2e0615d27e1c85e3572d431d17351453f417e55b"
   },
-  "signature": "Zop2DnM1EdxXyo1cS5wI8T+1ymUyr2tIyMENqpMA0KO7oEvZw2EngnM3xVBsTzG/NPUNqV3s3XsGkdc26CQRDw=="
+  "signature": "pAaIpuwyGhv9S0KcvGIGLUyunDHWtmHh23n5eYkWjvM6SIrM0FA3m+DjhZ4j2zbkXFDYCpKCY0TEwCc0Wr0yCQ=="
 }
