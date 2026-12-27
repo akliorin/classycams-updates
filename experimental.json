@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.117",
-    "notes": "Experimental preview 0.8.0.117: Open all eight Vision Lab model searches to broad public Hugging Face queries with package, task, and access disclosures, unified GGUF version matching without arbitrary part-count or quantization-suffix caps, and an optional recorder-compatible file filter. Beta promotion remains pending manual qualification.",
-    "size": 177046641,
-    "sha256": "7bc8448838b6cad2091e716fc600e5ba862742cd883e1b3e3da9696f5707573a"
+    "version": "0.8.0.118",
+    "notes": "Experimental preview 0.8.0.118: Measure all GGUF shards for accurate multi-part VRAM estimates, preserve delayed first-pass Vision Lab searches, and label blocked versions unavailable. Beta promotion remains pending manual qualification.",
+    "size": 177050870,
+    "sha256": "a8880cf8109c58dfe77abb297ddb5fac9846f6ca7769282b84a24d606e1ab7ff"
   },
-  "signature": "V/wf7YL129U7bB//YlQv1sXWZsc8fPevkp0HZnOsxfJzJlfqtHIIczXDPWHuCuMCF1FivyDiVmWUG3PC2VDTDA=="
+  "signature": "8FdjphAwzmgnrYBdL8f+7j/2iGZHtm383NdsYBpsmDqPux5QSAknVaXOPXTIyY4Rvwdqmu/j/yH2CU//odseAg=="
 }
