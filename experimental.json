@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.130",
-    "notes": "Stalled decoder cleanup, staged GPU recovery, compatible sampler reuse, selected-stream FPS qualification, and unified identity ownership with strict crop validation.",
-    "size": 177255702,
-    "sha256": "be7613460179f5d8028d940b6d0372717386c98cccb9651c852a6823670f14e9"
+    "version": "0.8.0.132",
+    "notes": "Optional independent SAM 2.1 outlines, Live tracker comparisons and private overlays, Replay masks and labeling, opt-in workflow actions, and hardened Replay/catalog validation.",
+    "size": 177401084,
+    "sha256": "8184e14c9577b3811832cd4facd20404d5dd534364dfa9778047b6e61a02b8dd"
   },
-  "signature": "adK/M22Umps8zgHNWi1iLRTZFnoFya5K0yP8MTNNPwDDYE/KWswQAFnMKWjwXnBVOHnTEg0QudtTZAsyxb/BBA=="
+  "signature": "bCCM4ha1pCCgW5ROqjQjTrH+/2HkW+iBVcTQ9Tj1j/G7az3ofwTs6150dHCVmSgBa9clAk3FJT9l2VgAwGObCg=="
 }
