@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.125",
-    "notes": "ClassyCams 0.8.0.125 Experimental development preview. Keeps vehicles seen only while parked out of default Visits All and Vehicles views while preserving travel, reviewed and dismissed items, and an opt-in Show parked vehicles filter with accurate quality counts; separates past service errors from active faults in Status, groups matching idle jobs in Quick Health, and adds 24-hour visual caption coverage and latest memory-delay explanation. Manual qualification pending.",
-    "size": 177308814,
-    "sha256": "6af456f6e4f0a844d00cb0d156983a6ce102b152be4afe3c5a2f9d0371efaa5d"
+    "version": "0.8.0.126",
+    "notes": "ClassyCams 0.8.0.126 Experimental development preview. Automatically refreshes open viewer pages\u2014including sign-in and setup\u2014after recorder updates using an opaque build marker, avoids caching reload loops with a manual-refresh prompt, preserves selections/filters/pagination across Visits, Faces, Alerts, and Inventory, defers reloads during active drafts, Replay jobs, unsaved scorecards, camera sign-in challenges, phone-pairing QR codes, and pending saves, and fixes Settings stuck busy on load failure. Existing browser tabs need to load this version once before auto-refresh activates on future updates. Manual qualification pending.",
+    "size": 177310178,
+    "sha256": "d047042ca1d69048734bc3f368434f39f5ed212394d3afc8e1d7f0552328d2fe"
   },
-  "signature": "xooPPuZmKKYZIaF0Zjv1PvjBeeQWGpkQ3V33rfXQU0sUBY8cnz6vc9LFaVNOWlV+qJqTJc38sZprSrb1zMd+AA=="
+  "signature": "OrR2j4l2Q+e8QoYj/YO8aPEX/957UNWpjMWJ2FzRnu5mDVoe1Tn4ye+1AbvqaYGUoyDSVMXfJ88GnwhlYjIcBQ=="
 }
