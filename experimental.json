@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.132",
-    "notes": "Optional independent SAM 2.1 outlines, Live tracker comparisons and private overlays, Replay masks and labeling, opt-in workflow actions, and hardened Replay/catalog validation.",
-    "size": 177401084,
-    "sha256": "8184e14c9577b3811832cd4facd20404d5dd534364dfa9778047b6e61a02b8dd"
+    "version": "0.8.0.133",
+    "notes": "One shared camera and time window across Vision Lab processing cards (1 hour to 7 days), resilient hourly counter history, preserved history-only camera selection, and visible Live box counts when history is empty.",
+    "size": 177417560,
+    "sha256": "882bf9935795c17247f06ac378bc4a84f6793e40423962f9ce2d505d144d0e67"
   },
-  "signature": "bCCM4ha1pCCgW5ROqjQjTrH+/2HkW+iBVcTQ9Tj1j/G7az3ofwTs6150dHCVmSgBa9clAk3FJT9l2VgAwGObCg=="
+  "signature": "3a7l2Q1e0fccI+gcNyvEhRverNNsHdw4tQZGH+U+CwwmUQnoM29bF6sqgreeVwD4AGjshDyNqjSo3B01BUsEBA=="
 }
