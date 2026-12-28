@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.120",
-    "notes": "Experimental preview 0.8.0.120: Keep X3D-M fight checks on CUDA with ONNX Runtime <1.18 (omitting unsupported use_tf32 while preserving 1.18+ settings) and report safe CUDA failure causes and confirmed fight scoring backends. Beta promotion remains pending manual qualification.",
-    "size": 177068734,
-    "sha256": "1a00a3ee603f82fcc545a14e417564ca09c4262c449863774aeccc28b7dcf3bf"
+    "version": "0.8.0.122",
+    "notes": "ClassyCams 0.8.0.122 Experimental: single-pass segmentation outlines with independent controls, reusable local Vision Lab workflows with Roboflow JSON subset import/export, optional Supervision trackers, and saved dual-lane Replay comparisons.",
+    "size": 177278342,
+    "sha256": "d6c9c6a16b69c208f6339c189a847df86df48d94b51fb98ec9c708daa444d943"
   },
-  "signature": "CT93NOQ9vebsqPPaq39mEd2GQxl5ODLwt7/BOFcrliNbWA+aHhr/6WtXy1OiVPMBeFU/Qp5TjRhrmzNSR6wwCQ=="
+  "signature": "u8bEM5N1EPz5hTftfCMZ3wj67Lm39nQsy+GDw8q9IGRY/uXTTpF1vOceOxD26xwLBt36wi2vPsldGMPMOBx6Dg=="
 }
