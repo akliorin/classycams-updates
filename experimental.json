@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.134",
-    "notes": "Steadier tracking across short gaps with cleaner mask worker teardown, Visit skeletons, workflow camera drawing and persistent counts, isolated Replay comparisons with stable scoring, and editable Lost & Found outlines.",
-    "size": 177419518,
-    "sha256": "0372aa7928f870529db41ef901da5003057e222ce6135036523be8d07b8031dc"
+    "version": "0.8.0.135",
+    "notes": "Wait for initial UniFi video readiness before speculative Live preload using pinned per-registration relay identity, verify startup and Live recoveries strictly within the same source/scope/page and 300s settle window, and group simultaneous Live disconnect notices.",
+    "size": 177428908,
+    "sha256": "bdf12283b078064953ec18974137cb3dc254e2d0ee78b9d91fadd725e5d2e83d"
   },
-  "signature": "Mgt82O62wP1g0+PEYMDshMhmJrmxY137sHbEzwJvhNEJxDVxFyPqwl9ucDQE2dqOd9NrqmcC+reBgzMFFEUcCA=="
+  "signature": "g6jsit8rz0+yWyOOUTI86bU6I5yDBjgH5Wg54nlwBxP6+K5nOJisVUEnuTMtklg+jV/hLTMquy6UclhT8fmSCg=="
 }
