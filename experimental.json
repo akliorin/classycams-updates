@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.124",
-    "notes": "ClassyCams 0.8.0.124 Experimental: reversible relabel, dismiss, and restore for animal, vehicle, and other non-person sightings in Visits, Dismissed sightings only filter, and six additional bundled animal classes (plus deer) under Animals.",
-    "size": 177280964,
-    "sha256": "2cb9ac255f829a471010d9929ea4c1f2b2db360c7c020edff826bba90144e4c0"
+    "version": "0.8.0.125",
+    "notes": "ClassyCams 0.8.0.125 Experimental development preview. Keeps vehicles seen only while parked out of default Visits All and Vehicles views while preserving travel, reviewed and dismissed items, and an opt-in Show parked vehicles filter with accurate quality counts; separates past service errors from active faults in Status, groups matching idle jobs in Quick Health, and adds 24-hour visual caption coverage and latest memory-delay explanation. Manual qualification pending.",
+    "size": 177308814,
+    "sha256": "6af456f6e4f0a844d00cb0d156983a6ce102b152be4afe3c5a2f9d0371efaa5d"
   },
-  "signature": "4jW+VjzzehgmTbgNvrSuHBrfLZTUlxOnlKH6L3IVHnDBCWKZmQrx68Qu/jvZiRgVveXXAgED5gElpqs26QDgAA=="
+  "signature": "xooPPuZmKKYZIaF0Zjv1PvjBeeQWGpkQ3V33rfXQU0sUBY8cnz6vc9LFaVNOWlV+qJqTJc38sZprSrb1zMd+AA=="
 }
