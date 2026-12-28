@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.133",
-    "notes": "One shared camera and time window across Vision Lab processing cards (1 hour to 7 days), resilient hourly counter history, preserved history-only camera selection, and visible Live box counts when history is empty.",
-    "size": 177417560,
-    "sha256": "882bf9935795c17247f06ac378bc4a84f6793e40423962f9ce2d505d144d0e67"
+    "version": "0.8.0.134",
+    "notes": "Steadier tracking across short gaps with cleaner mask worker teardown, Visit skeletons, workflow camera drawing and persistent counts, isolated Replay comparisons with stable scoring, and editable Lost & Found outlines.",
+    "size": 177419518,
+    "sha256": "0372aa7928f870529db41ef901da5003057e222ce6135036523be8d07b8031dc"
   },
-  "signature": "3a7l2Q1e0fccI+gcNyvEhRverNNsHdw4tQZGH+U+CwwmUQnoM29bF6sqgreeVwD4AGjshDyNqjSo3B01BUsEBA=="
+  "signature": "Mgt82O62wP1g0+PEYMDshMhmJrmxY137sHbEzwJvhNEJxDVxFyPqwl9ucDQE2dqOd9NrqmcC+reBgzMFFEUcCA=="
 }
