@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.122",
-    "notes": "ClassyCams 0.8.0.122 Experimental: single-pass segmentation outlines with independent controls, reusable local Vision Lab workflows with Roboflow JSON subset import/export, optional Supervision trackers, and saved dual-lane Replay comparisons.",
-    "size": 177278342,
-    "sha256": "d6c9c6a16b69c208f6339c189a847df86df48d94b51fb98ec9c708daa444d943"
+    "version": "0.8.0.123",
+    "notes": "ClassyCams 0.8.0.123 Experimental: Vision Lab Segmentation card, compatible mask-capable detector list, disabled unavailable mask controls preserving saved preferences, and capability-aware Live Show masks.",
+    "size": 177278972,
+    "sha256": "1b85e33bf09301d1473d8c2127db2e997ec1f328acdf50aab5aa9d351a51e0ae"
   },
-  "signature": "u8bEM5N1EPz5hTftfCMZ3wj67Lm39nQsy+GDw8q9IGRY/uXTTpF1vOceOxD26xwLBt36wi2vPsldGMPMOBx6Dg=="
+  "signature": "fKwH/UTThb+0jvfvGkJKo7y7unJWJIQXfrLoWrEmL1P1m9k6Wo4VBsc06GB37MxZ7Dv9HG/29fdwfYFHbXwiDQ=="
 }
