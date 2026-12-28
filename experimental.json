@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.128",
-    "notes": "ClassyCams 0.8.0.128 Experimental development preview. Explains known decoder warnings, AI analysis frame misses, sampler stalls, separate storage queue and execution delays, and confirmed recovery durations directly in Problems while retaining every original event and keeping unknown decoder titles neutral. Recording and detection behavior are unchanged. Manual qualification pending.",
-    "size": 177218995,
-    "sha256": "1a66c2e9d582ed10a761ab644f0c4b3c2fda7e2a1614de1bdab5b8e4b57a4de3"
+    "version": "0.8.0.129",
+    "notes": "Cleaner service upgrades, measured automatic AI startup FPS, and clearer detector status and Live outline diagnostics.",
+    "size": 177284011,
+    "sha256": "30f2e180cfd0a38af174a31f9bcf9ebaee5e8f8562f8df0427fe2a71205d2b55"
   },
-  "signature": "drrLvLT8A8aX5+iolyV3IZ0NHItQQFRWLBfAXHNF4lkWxpa/E9i8S2v1tHGwWRvJu+ok1USfHZoaxav83g6vBg=="
+  "signature": "/m3pHR1oNFIE9dXYi79h4YuR1dM+iX7ag/wv5/hPeOWZz/IJJqtkh/okhFjokZM5HJh+8x3i71TAmSbzoSdDDQ=="
 }
