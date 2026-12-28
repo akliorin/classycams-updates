@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.119",
-    "notes": "Experimental preview 0.8.0.119: Automatic Safetensors across all eight Vision Lab stages via an opt-in pinned PyTorch runtime with strict offline file verification and preserved existing model selections. Beta promotion remains pending manual qualification.",
-    "size": 177072358,
-    "sha256": "9acf681910b915d0b4dd1c1d7dc7532c852fa906b393426d3d13dd35a0d2ef25"
+    "version": "0.8.0.120",
+    "notes": "Experimental preview 0.8.0.120: Keep X3D-M fight checks on CUDA with ONNX Runtime <1.18 (omitting unsupported use_tf32 while preserving 1.18+ settings) and report safe CUDA failure causes and confirmed fight scoring backends. Beta promotion remains pending manual qualification.",
+    "size": 177068734,
+    "sha256": "1a00a3ee603f82fcc545a14e417564ca09c4262c449863774aeccc28b7dcf3bf"
   },
-  "signature": "6FQP2dZPxWMTTfv5x5kx8CmrPy1Mrwhc0F+2VVqBzkXY9JtK26nugZyFR9gCEhhoR4Rn+hRgx0HHL+frLh2LDg=="
+  "signature": "CT93NOQ9vebsqPPaq39mEd2GQxl5ODLwt7/BOFcrliNbWA+aHhr/6WtXy1OiVPMBeFU/Qp5TjRhrmzNSR6wwCQ=="
 }
