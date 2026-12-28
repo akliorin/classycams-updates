@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.135",
-    "notes": "Wait for initial UniFi video readiness before speculative Live preload using pinned per-registration relay identity, verify startup and Live recoveries strictly within the same source/scope/page and 300s settle window, and group simultaneous Live disconnect notices.",
-    "size": 177428908,
-    "sha256": "bdf12283b078064953ec18974137cb3dc254e2d0ee78b9d91fadd725e5d2e83d"
+    "version": "0.8.0.137",
+    "notes": "Side-by-side fight detector Replay Lab, fullscreen phone scrub previews and quieter playback notices, and restored Vision Lab switches.",
+    "size": 177467716,
+    "sha256": "8bc6865ae82e9e6cc9d2121886598bcdccbf6d2cbf25bbf5f621b0ae641120fd"
   },
-  "signature": "g6jsit8rz0+yWyOOUTI86bU6I5yDBjgH5Wg54nlwBxP6+K5nOJisVUEnuTMtklg+jV/hLTMquy6UclhT8fmSCg=="
+  "signature": "237zkl8Wb94KZCH1DHCpzksaQ/OH+9+tu9lx9JN7zixexECE7InX/gMgEElrGswjYj1sC6n5S7ZoWRUWGJdgBg=="
 }
