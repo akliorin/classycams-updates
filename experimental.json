@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.123",
-    "notes": "ClassyCams 0.8.0.123 Experimental: Vision Lab Segmentation card, compatible mask-capable detector list, disabled unavailable mask controls preserving saved preferences, and capability-aware Live Show masks.",
-    "size": 177278972,
-    "sha256": "1b85e33bf09301d1473d8c2127db2e997ec1f328acdf50aab5aa9d351a51e0ae"
+    "version": "0.8.0.124",
+    "notes": "ClassyCams 0.8.0.124 Experimental: reversible relabel, dismiss, and restore for animal, vehicle, and other non-person sightings in Visits, Dismissed sightings only filter, and six additional bundled animal classes (plus deer) under Animals.",
+    "size": 177280964,
+    "sha256": "2cb9ac255f829a471010d9929ea4c1f2b2db360c7c020edff826bba90144e4c0"
   },
-  "signature": "fKwH/UTThb+0jvfvGkJKo7y7unJWJIQXfrLoWrEmL1P1m9k6Wo4VBsc06GB37MxZ7Dv9HG/29fdwfYFHbXwiDQ=="
+  "signature": "4jW+VjzzehgmTbgNvrSuHBrfLZTUlxOnlKH6L3IVHnDBCWKZmQrx68Qu/jvZiRgVveXXAgED5gElpqs26QDgAA=="
 }
