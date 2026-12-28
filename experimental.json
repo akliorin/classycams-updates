@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.129",
-    "notes": "Cleaner service upgrades, measured automatic AI startup FPS, and clearer detector status and Live outline diagnostics.",
-    "size": 177284011,
-    "sha256": "30f2e180cfd0a38af174a31f9bcf9ebaee5e8f8562f8df0427fe2a71205d2b55"
+    "version": "0.8.0.130",
+    "notes": "Stalled decoder cleanup, staged GPU recovery, compatible sampler reuse, selected-stream FPS qualification, and unified identity ownership with strict crop validation.",
+    "size": 177255702,
+    "sha256": "be7613460179f5d8028d940b6d0372717386c98cccb9651c852a6823670f14e9"
   },
-  "signature": "/m3pHR1oNFIE9dXYi79h4YuR1dM+iX7ag/wv5/hPeOWZz/IJJqtkh/okhFjokZM5HJh+8x3i71TAmSbzoSdDDQ=="
+  "signature": "adK/M22Umps8zgHNWi1iLRTZFnoFya5K0yP8MTNNPwDDYE/KWswQAFnMKWjwXnBVOHnTEg0QudtTZAsyxb/BBA=="
 }
