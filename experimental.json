@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.137",
-    "notes": "Side-by-side fight detector Replay Lab, fullscreen phone scrub previews and quieter playback notices, and restored Vision Lab switches.",
-    "size": 177467716,
-    "sha256": "8bc6865ae82e9e6cc9d2121886598bcdccbf6d2cbf25bbf5f621b0ae641120fd"
+    "version": "0.8.0.138",
+    "notes": "ClassyCams 0.8.0.138 Experimental: fullscreen Playback camera switching, on-demand visual checks & /api/visual-work, complete OpenAPI catalog & CLI describe/head/delete, 500 MB Replay uploads & Pose timeline, cross-camera Play Visit & stitched Visits with Undo, and confirmed-answer Visit examples.",
+    "size": 177532315,
+    "sha256": "bcfdb43f693c828ed2d707541cfbfd5dee6c76e90ccfa620b1a1a38720967953"
   },
-  "signature": "237zkl8Wb94KZCH1DHCpzksaQ/OH+9+tu9lx9JN7zixexECE7InX/gMgEElrGswjYj1sC6n5S7ZoWRUWGJdgBg=="
+  "signature": "cnzYp1kVoc3DAhKKfDo8lBrH7RfraSo9DzumWk95Ak7MVDR9exN2wVnSYKN6Vyr5oWcK1fIH+BBPzn0Z5FH3Ag=="
 }
