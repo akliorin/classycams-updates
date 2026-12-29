@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.138",
-    "notes": "ClassyCams 0.8.0.138 Experimental: fullscreen Playback camera switching, on-demand visual checks & /api/visual-work, complete OpenAPI catalog & CLI describe/head/delete, 500 MB Replay uploads & Pose timeline, cross-camera Play Visit & stitched Visits with Undo, and confirmed-answer Visit examples.",
-    "size": 177532315,
-    "sha256": "bcfdb43f693c828ed2d707541cfbfd5dee6c76e90ccfa620b1a1a38720967953"
+    "version": "0.8.0.139",
+    "notes": "ClassyCams 0.8.0.139 Experimental: 30-second Room Builder (2D + 1st-person Camera POV with wall-clipped LOS overlays), versioned GET/POST /api/site/map geometry compiler, and Live cross-camera ID sharing with Hungarian matching, doorway portal handoffs, and silent rolling RANSAC homography.",
+    "size": 177560493,
+    "sha256": "ee55848aa74120f4d024030262b26d1a9e94099319326e3b6bdd4e12940e4df0"
   },
-  "signature": "cnzYp1kVoc3DAhKKfDo8lBrH7RfraSo9DzumWk95Ak7MVDR9exN2wVnSYKN6Vyr5oWcK1fIH+BBPzn0Z5FH3Ag=="
+  "signature": "St9rzGGdsvOwdQy8vMMOaXBw+1LiuRpRSW3y0UeaHqe/vKgRQAxzymI31LhcQUEyYpceZfJFcxturtklVfeLBw=="
 }
