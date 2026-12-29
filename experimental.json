@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.139",
-    "notes": "ClassyCams 0.8.0.139 Experimental: 30-second Room Builder (2D + 1st-person Camera POV with wall-clipped LOS overlays), versioned GET/POST /api/site/map geometry compiler, and Live cross-camera ID sharing with Hungarian matching, doorway portal handoffs, and silent rolling RANSAC homography.",
-    "size": 177560493,
-    "sha256": "ee55848aa74120f4d024030262b26d1a9e94099319326e3b6bdd4e12940e4df0"
+    "version": "0.8.0.140",
+    "notes": "Experimental preview of ClassyCams 0.8.0.140 (commit 836298b21135). Fixes Visit example and detector-settings KeyErrors, background worker StorageUnavailable crashes, storage write-lane and alert-expiry stalls, Visits bulk-bar error wrapping, and Status disabled-camera posters, and adds actual camera current-view overlay to Room Builder 1st-person POV. Manual and full release qualification remain pending.",
+    "size": 177558641,
+    "sha256": "3437b19123a8a57f942231f98337559dd41e81edb56bb3ab19b94296fadde530"
   },
-  "signature": "St9rzGGdsvOwdQy8vMMOaXBw+1LiuRpRSW3y0UeaHqe/vKgRQAxzymI31LhcQUEyYpceZfJFcxturtklVfeLBw=="
+  "signature": "4uwqEqD+tYGv8y3ZY3L7686/2R1PfWlAhvTL+H/xUTs30DeXLOSZWdd6syrR+E3Ygm9eAkFHUE55dohm7gkTDQ=="
 }
