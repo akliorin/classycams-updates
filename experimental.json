@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.154",
-    "notes": "Experimental preview of ClassyCams 0.8.0.154 (unassigned public installer). Includes changes since 0.8.0.140: isolated camera AI edits and stream startup recovery, consolidated alert setup in Settings (Cameras, Devices, Defaults) with recipient and schedule warnings, per-disk Status read/write latency with bounded journal recovery, Training rankings moved into Intelligence, measured-only recording gaps with Playback and Replay hardening, voluntary-stop recording tail sealing, Live GPU memory forecast and eviction separation, grouped archive clock-jump warnings, one-pass MP4 timing and drive-switch survival, persistent CUDA JIT cache, refreshed hardware stack review, and synced third-party notice checksum. Manual and full release qualification remain pending.",
-    "size": 177767743,
-    "sha256": "ac58b4c532d949ddfb1e3455275c8ff26b61bfa61ceab0d171d990d461a62332"
+    "version": "0.8.0.155",
+    "notes": "Experimental preview of ClassyCams 0.8.0.155 (unassigned public installer). Includes changes since 0.8.0.154: quieter signed-out browser sign-in access logs with Cache-Control: no-store and Vary: Cookie while keeping stale session and authorization failures flagged, cleaner resource broker and stream diagnostics ownership boundaries without changing admission or recovery policies, unified cancellable mobile detection-zone save confirmation, and declared OpenSSL 3 (libssl3t64) dependency for the pinned llama.cpp runtime. Manual and full release qualification remain pending.",
+    "size": 177779274,
+    "sha256": "f2275aad1d1986901202befb672732568a35e15606d787f257dd5b75d3da1d4a"
   },
-  "signature": "H7FC9fLVJpIFkJKwt75I2zZ/qN2Pws3n//6r8NL/GuH55X/+kUv9L4TqeOMazJZ4yQCvzmVb+zOfe2pSHT4sDQ=="
+  "signature": "7BwQXdjnjeJD4QjFsWbEfDk4QVPoiKGMWs2pUhdEM+KFg8l+e2zkjfxlzIArCYBJHNimrVCMtkPsGqTRi6nDCA=="
 }
