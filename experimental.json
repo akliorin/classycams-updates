@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.162",
-    "notes": "Keep Visits and Faces person assignments off the recording writer, reliably skip unnamed cards during typed-name lookups, and confirm lost save replies via read-only revision-bound receipts without replaying writes.",
-    "size": 177765704,
-    "sha256": "33e9485d34c1e5ed81fb0ac6379318ed88bfb060a2d8e46082505905fd700d0d"
+    "version": "0.8.0.165",
+    "notes": "Faster compiled tracking, masks, pose decoding, and zoned motion; per-camera detection-only Live mode; steadier Live memory accounting and isolated pose startup; optional Pascal PyTorch CUDA 12.6 runtime setup; hardened saved-review recovery, mobile viewing sessions, and camera controls; fixed third-party wheel inspection and synchronized native notice checksum.",
+    "size": 178087694,
+    "sha256": "d85e6369faab49592a9ecfbf7a70f9a93151f0132c191c47174fea323902963f"
   },
-  "signature": "RaZz+XM3XWIrMGf+OYbBEgrXyjWpO7ZvAj3A3gnJfRX3H1nZNuPliQaNNjacZDjFRL0G0TRKZyJEvtgUW8R7DA=="
+  "signature": "aLqYQr/DmappM9/WfZH4VeBMs6Nc7HKOnum3XL4eda8/vXwO5/kZypehUV9OFwnYZEmt11rJrRXhVjtmURWeCA=="
 }
