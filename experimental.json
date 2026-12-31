@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.155",
-    "notes": "Experimental preview of ClassyCams 0.8.0.155 (unassigned public installer). Includes changes since 0.8.0.154: quieter signed-out browser sign-in access logs with Cache-Control: no-store and Vary: Cookie while keeping stale session and authorization failures flagged, cleaner resource broker and stream diagnostics ownership boundaries without changing admission or recovery policies, unified cancellable mobile detection-zone save confirmation, and declared OpenSSL 3 (libssl3t64) dependency for the pinned llama.cpp runtime. Manual and full release qualification remain pending.",
-    "size": 177779274,
-    "sha256": "f2275aad1d1986901202befb672732568a35e15606d787f257dd5b75d3da1d4a"
+    "version": "0.8.0.156",
+    "notes": "Experimental preview of ClassyCams 0.8.0.156 (unassigned public installer). Includes changes since 0.8.0.155: saved sighting policy helpers extracted into a dedicated module so policy and identity reads no longer load the live detector engine, shared assignment and geometry helpers breaking internal tracking import cycles and removing face-module dependencies from track matching, preserved legacy alert notes and policy/identity compatibility, and retired unused helpers and duplicate validators. Manual and full release qualification remain pending.",
+    "size": 177758033,
+    "sha256": "2fbaa9a42fc1dd226abd126d95c871d0aae571711f50121818e6a81a6085d0e6"
   },
-  "signature": "7BwQXdjnjeJD4QjFsWbEfDk4QVPoiKGMWs2pUhdEM+KFg8l+e2zkjfxlzIArCYBJHNimrVCMtkPsGqTRi6nDCA=="
+  "signature": "HQq57kdgTXiWhbzgSZNCC25BfdHaDPyaWOuJADOegd4XuKXhLQ8jMmZ9ykEXwd6GjvV7KY697INsvllw25yWBA=="
 }
