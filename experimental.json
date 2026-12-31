@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.157",
-    "notes": "Experimental preview of ClassyCams 0.8.0.157 (unassigned public installer). Includes changes since 0.8.0.156: streamlined Recording Pulse and Status coverage copy with timeline help behind an accessible question-mark disclosure and persistent stale-snapshot warnings across filter toggles, plus Vision Lab automatic picture adjustment history with before/after values, evidence, bounded sibling-page fallback during archive outages, and durable guarded Undo that preserves newer manual edits and recovers receipts through sustained journal outages. Manual and full release qualification remain pending.",
-    "size": 177739867,
-    "sha256": "0205e77655a40ba653b34e46353b577cdaf9e16dedf1ec13622b0b739c2f179c"
+    "version": "0.8.0.158",
+    "notes": "Experimental preview of ClassyCams 0.8.0.158 (unassigned public installer). Includes changes since 0.8.0.157: separated frame observation and visit handling from metadata storage dispatch without changing detection behavior, updated Vision Lab evidence mapping references, and fixed oversized scene metadata batch writes to save every event instead of stopping at 128, deduplicate retries, and roll back atomically on failure. Manual and full release qualification remain pending.",
+    "size": 177749017,
+    "sha256": "948a66d974fda4ef9d7e7d30f574a24640f73cb9498e343b11631499609ee39e"
   },
-  "signature": "TTqylp0YOsLSwHLYKRnF5CPNRnd+jfkB2zUxBcOlkkpIvhGPj5l9xE+ocjgvrFrgtKBfsasvGQBQFJAMg8KiBQ=="
+  "signature": "wowOUJvgZqxbF6sIw8SMjnfyHrP7ic+TiIEOASURkGvXQwNoyHOXJz/J3TCcPlAUdP/NuYDAdlPCfvHWFlj/DA=="
 }
