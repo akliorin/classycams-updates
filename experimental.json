@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.158",
-    "notes": "Experimental preview of ClassyCams 0.8.0.158 (unassigned public installer). Includes changes since 0.8.0.157: separated frame observation and visit handling from metadata storage dispatch without changing detection behavior, updated Vision Lab evidence mapping references, and fixed oversized scene metadata batch writes to save every event instead of stopping at 128, deduplicate retries, and roll back atomically on failure. Manual and full release qualification remain pending.",
-    "size": 177749017,
-    "sha256": "948a66d974fda4ef9d7e7d30f574a24640f73cb9498e343b11631499609ee39e"
+    "version": "0.8.0.159",
+    "notes": "Experimental preview of ClassyCams 0.8.0.159 (unassigned public installer). Includes changes since 0.8.0.158: moved picture-edit recovery and locking into the AI choices file module to break the settings import loop during picture-quality saves, prevented first-run setup from running inside the lock when settings are absent, and stopped pending picture saves cleanly if settings disappear while waiting on the lock. Manual and full release qualification remain pending.",
+    "size": 177744588,
+    "sha256": "618ca93eda7fb250f66bc3822b123d4d6de0a0d584f6ab6fc01f15ac3c420d41"
   },
-  "signature": "wowOUJvgZqxbF6sIw8SMjnfyHrP7ic+TiIEOASURkGvXQwNoyHOXJz/J3TCcPlAUdP/NuYDAdlPCfvHWFlj/DA=="
+  "signature": "YZNaG74X5+9djI4r0vVpoSK/Hy7Ct5CFiu0eUSY0NiKdPRjW1Evif2Xr6nMKcjT6LmKCLU5Mzlzgko8gI1phAQ=="
 }
