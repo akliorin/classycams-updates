@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.156",
-    "notes": "Experimental preview of ClassyCams 0.8.0.156 (unassigned public installer). Includes changes since 0.8.0.155: saved sighting policy helpers extracted into a dedicated module so policy and identity reads no longer load the live detector engine, shared assignment and geometry helpers breaking internal tracking import cycles and removing face-module dependencies from track matching, preserved legacy alert notes and policy/identity compatibility, and retired unused helpers and duplicate validators. Manual and full release qualification remain pending.",
-    "size": 177758033,
-    "sha256": "2fbaa9a42fc1dd226abd126d95c871d0aae571711f50121818e6a81a6085d0e6"
+    "version": "0.8.0.157",
+    "notes": "Experimental preview of ClassyCams 0.8.0.157 (unassigned public installer). Includes changes since 0.8.0.156: streamlined Recording Pulse and Status coverage copy with timeline help behind an accessible question-mark disclosure and persistent stale-snapshot warnings across filter toggles, plus Vision Lab automatic picture adjustment history with before/after values, evidence, bounded sibling-page fallback during archive outages, and durable guarded Undo that preserves newer manual edits and recovers receipts through sustained journal outages. Manual and full release qualification remain pending.",
+    "size": 177739867,
+    "sha256": "0205e77655a40ba653b34e46353b577cdaf9e16dedf1ec13622b0b739c2f179c"
   },
-  "signature": "HQq57kdgTXiWhbzgSZNCC25BfdHaDPyaWOuJADOegd4XuKXhLQ8jMmZ9ykEXwd6GjvV7KY697INsvllw25yWBA=="
+  "signature": "TTqylp0YOsLSwHLYKRnF5CPNRnd+jfkB2zUxBcOlkkpIvhGPj5l9xE+ocjgvrFrgtKBfsasvGQBQFJAMg8KiBQ=="
 }
