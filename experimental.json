@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.159",
-    "notes": "Experimental preview of ClassyCams 0.8.0.159 (unassigned public installer). Includes changes since 0.8.0.158: moved picture-edit recovery and locking into the AI choices file module to break the settings import loop during picture-quality saves, prevented first-run setup from running inside the lock when settings are absent, and stopped pending picture saves cleanly if settings disappear while waiting on the lock. Manual and full release qualification remain pending.",
-    "size": 177744588,
-    "sha256": "618ca93eda7fb250f66bc3822b123d4d6de0a0d584f6ab6fc01f15ac3c420d41"
+    "version": "0.8.0.160",
+    "notes": "Experimental preview of ClassyCams 0.8.0.160 (unassigned public installer). Includes changes since 0.8.0.159: extracted Replay pose-pair decisions and evidence scheduling into a dedicated module kept outside worker import loops, shared the sample window with outline comparisons, updated Replay evidence references, and reused each person's measured posture across pairs to cut redundant calculations while preserving monitor and pose event ordering, per-mode confidence thresholds, per-run state, publication rollback, and cancellation. Manual and full release qualification remain pending.",
+    "size": 177749462,
+    "sha256": "e743d529a225209d357e923d6fe2a7f5bb14b806bcda77202374f31d4e34bf96"
   },
-  "signature": "YZNaG74X5+9djI4r0vVpoSK/Hy7Ct5CFiu0eUSY0NiKdPRjW1Evif2Xr6nMKcjT6LmKCLU5Mzlzgko8gI1phAQ=="
+  "signature": "3fSmfvQTbaPVPoTjIzhJMoSrc/ejpiDDHnj3Zn3tVdoX7Zthe31TplalA+xpi2LDYuGH/Y01xnI90CvlATH/DQ=="
 }
