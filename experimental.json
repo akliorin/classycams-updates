@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.167",
-    "notes": "Native Rust Visit/stationary/clearances/matching optimizations, zero-fill tensor reads, native-first Live with HEVC SPS & Pascal isolation, Vision Lab TensorRT rebuild, and opt-in per-camera Alert hours.",
-    "size": 178111904,
-    "sha256": "608ac0a047e775ec41199a9e77ee12b07fc743cc910eb8fa4265dfbbe206b0b2"
+    "version": "0.8.0.168",
+    "notes": "ClassyCams Experimental 0.8.0.168: native Rust body gallery scoring and historical session reduction, reduced detector and shared-inference frame copies, and decoupled GPU worker and Replay pipeline modules.",
+    "size": 178097746,
+    "sha256": "788f019cd58d68cbd7cb0279d7a4f22cc2c7a9577c7f23614322a49cacddb0ba"
   },
-  "signature": "ATrw/tMkiKnL8AEmMk/bYucALb8a6DPVMYbdXkgpeffiG+Thdq1ascrJlB1hG398UEbahMbSjtSH3ur4lVYmCQ=="
+  "signature": "CJL4ujeWjFl0fbij0rSyUwDyf/ePbsJgb7EKUFx8ySz5Ydd1NmwfIVn5rPAPmRHLNcbqjJZ7N1WfFSrKFrDrDQ=="
 }
