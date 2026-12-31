@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.165",
-    "notes": "Faster compiled tracking, masks, pose decoding, and zoned motion; per-camera detection-only Live mode; steadier Live memory accounting and isolated pose startup; optional Pascal PyTorch CUDA 12.6 runtime setup; hardened saved-review recovery, mobile viewing sessions, and camera controls; fixed third-party wheel inspection and synchronized native notice checksum.",
-    "size": 178087694,
-    "sha256": "d85e6369faab49592a9ecfbf7a70f9a93151f0132c191c47174fea323902963f"
+    "version": "0.8.0.167",
+    "notes": "Native Rust Visit/stationary/clearances/matching optimizations, zero-fill tensor reads, native-first Live with HEVC SPS & Pascal isolation, Vision Lab TensorRT rebuild, and opt-in per-camera Alert hours.",
+    "size": 178111904,
+    "sha256": "608ac0a047e775ec41199a9e77ee12b07fc743cc910eb8fa4265dfbbe206b0b2"
   },
-  "signature": "aLqYQr/DmappM9/WfZH4VeBMs6Nc7HKOnum3XL4eda8/vXwO5/kZypehUV9OFwnYZEmt11rJrRXhVjtmURWeCA=="
+  "signature": "ATrw/tMkiKnL8AEmMk/bYucALb8a6DPVMYbdXkgpeffiG+Thdq1ascrJlB1hG398UEbahMbSjtSH3ur4lVYmCQ=="
 }
