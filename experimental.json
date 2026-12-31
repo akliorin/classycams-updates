@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.160",
-    "notes": "Experimental preview of ClassyCams 0.8.0.160 (unassigned public installer). Includes changes since 0.8.0.159: extracted Replay pose-pair decisions and evidence scheduling into a dedicated module kept outside worker import loops, shared the sample window with outline comparisons, updated Replay evidence references, and reused each person's measured posture across pairs to cut redundant calculations while preserving monitor and pose event ordering, per-mode confidence thresholds, per-run state, publication rollback, and cancellation. Manual and full release qualification remain pending.",
-    "size": 177749462,
-    "sha256": "e743d529a225209d357e923d6fe2a7f5bb14b806bcda77202374f31d4e34bf96"
+    "version": "0.8.0.161",
+    "notes": "Retired unused recurring-view planning and batch zoom helpers while keeping saved Lost & Found checkpoint readers and identical single-frame detection fusion; tightened a segmentation qualification test contract for JSON checksum round trips.",
+    "size": 177777889,
+    "sha256": "afaccb4954c15c435e9118c94de36cea86fa587db9e34abd6a0f088162e0574e"
   },
-  "signature": "3fSmfvQTbaPVPoTjIzhJMoSrc/ejpiDDHnj3Zn3tVdoX7Zthe31TplalA+xpi2LDYuGH/Y01xnI90CvlATH/DQ=="
+  "signature": "M7ukjZAO6d9+kzgTWlBo5NF0LsnJ3xGKmy3YSlZspsn0zVNdIVfLyjrTUwOPCFfnHkxCSwWo4zBaR05tZEKbCA=="
 }
