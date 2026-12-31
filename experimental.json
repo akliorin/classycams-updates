@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.140",
-    "notes": "Experimental preview of ClassyCams 0.8.0.140 (commit 836298b21135). Fixes Visit example and detector-settings KeyErrors, background worker StorageUnavailable crashes, storage write-lane and alert-expiry stalls, Visits bulk-bar error wrapping, and Status disabled-camera posters, and adds actual camera current-view overlay to Room Builder 1st-person POV. Manual and full release qualification remain pending.",
-    "size": 177558641,
-    "sha256": "3437b19123a8a57f942231f98337559dd41e81edb56bb3ab19b94296fadde530"
+    "version": "0.8.0.154",
+    "notes": "Experimental preview of ClassyCams 0.8.0.154 (unassigned public installer). Includes changes since 0.8.0.140: isolated camera AI edits and stream startup recovery, consolidated alert setup in Settings (Cameras, Devices, Defaults) with recipient and schedule warnings, per-disk Status read/write latency with bounded journal recovery, Training rankings moved into Intelligence, measured-only recording gaps with Playback and Replay hardening, voluntary-stop recording tail sealing, Live GPU memory forecast and eviction separation, grouped archive clock-jump warnings, one-pass MP4 timing and drive-switch survival, persistent CUDA JIT cache, refreshed hardware stack review, and synced third-party notice checksum. Manual and full release qualification remain pending.",
+    "size": 177767743,
+    "sha256": "ac58b4c532d949ddfb1e3455275c8ff26b61bfa61ceab0d171d990d461a62332"
   },
-  "signature": "4uwqEqD+tYGv8y3ZY3L7686/2R1PfWlAhvTL+H/xUTs30DeXLOSZWdd6syrR+E3Ygm9eAkFHUE55dohm7gkTDQ=="
+  "signature": "H7FC9fLVJpIFkJKwt75I2zZ/qN2Pws3n//6r8NL/GuH55X/+kUv9L4TqeOMazJZ4yQCvzmVb+zOfe2pSHT4sDQ=="
 }
