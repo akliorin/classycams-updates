@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.161",
-    "notes": "Retired unused recurring-view planning and batch zoom helpers while keeping saved Lost & Found checkpoint readers and identical single-frame detection fusion; tightened a segmentation qualification test contract for JSON checksum round trips.",
-    "size": 177777889,
-    "sha256": "afaccb4954c15c435e9118c94de36cea86fa587db9e34abd6a0f088162e0574e"
+    "version": "0.8.0.162",
+    "notes": "Keep Visits and Faces person assignments off the recording writer, reliably skip unnamed cards during typed-name lookups, and confirm lost save replies via read-only revision-bound receipts without replaying writes.",
+    "size": 177765704,
+    "sha256": "33e9485d34c1e5ed81fb0ac6379318ed88bfb060a2d8e46082505905fd700d0d"
   },
-  "signature": "M7ukjZAO6d9+kzgTWlBo5NF0LsnJ3xGKmy3YSlZspsn0zVNdIVfLyjrTUwOPCFfnHkxCSwWo4zBaR05tZEKbCA=="
+  "signature": "RaZz+XM3XWIrMGf+OYbBEgrXyjWpO7ZvAj3A3gnJfRX3H1nZNuPliQaNNjacZDjFRL0G0TRKZyJEvtgUW8R7DA=="
 }
