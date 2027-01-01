@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.168",
-    "notes": "ClassyCams Experimental 0.8.0.168: native Rust body gallery scoring and historical session reduction, reduced detector and shared-inference frame copies, and decoupled GPU worker and Replay pipeline modules.",
-    "size": 178097746,
-    "sha256": "788f019cd58d68cbd7cb0279d7a4f22cc2c7a9577c7f23614322a49cacddb0ba"
+    "version": "0.8.0.169",
+    "notes": "ClassyCams Experimental 0.8.0.169: native Rust Playback indexing, fragment durations, and Compare clock reuse; direct Rust Recording Pulse coverage reduction; Rust Live overlay geometry; and seamless RTSP Live handover across CPU/GPU decoder changes.",
+    "size": 178137309,
+    "sha256": "ae2969f6079b8a754641094051eeb351daa62496f9cba62704c302ed4205c37e"
   },
-  "signature": "CJL4ujeWjFl0fbij0rSyUwDyf/ePbsJgb7EKUFx8ySz5Ydd1NmwfIVn5rPAPmRHLNcbqjJZ7N1WfFSrKFrDrDQ=="
+  "signature": "HNwD9h7o0J98y099RVOsh9GYLXWGwol3dab1/T+9rClmOzRGJL/4DvgC9nwj7wIQhHaWdh3fIEThiiyN3XUyCA=="
 }
