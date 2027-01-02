@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.170",
-    "notes": "Experimental preview 0.8.0.170 (unqualified): pauses background reads during selected video, predicts late Playback pieces for proactive Data Saver switching, and releases hidden Live grid sockets while prioritizing first Playback picture. Incomplete beta qualification.",
-    "size": 178132874,
-    "sha256": "b96257849102a83da7b7580b931bdd3747f8c7253a4be0295d664c0b74c8af26"
+    "version": "0.8.0.171",
+    "notes": "Experimental preview 0.8.0.171 (unqualified): clearer alert schedules, paused Playback diagnostics, lower idle Playback polling, Status seek-to-motion timing, stricter download-size checks, silent Live recovery, consistent native mask/pose box checks, decoupled model shutdown, and native Recording Pulse gap sweep. Incomplete beta qualification.",
+    "size": 178175063,
+    "sha256": "98d01ef19f60399a67f70bdd7da8d4c2a743a20ba0ffb37d0eb13478f3e06dee"
   },
-  "signature": "JrLDorfltshMyX9BSfJtoBlnKyLLX67Gipe/RmVuhU/F/9H5Zv6IlubdnQuE1tTw3ISUHI4N5PqxHQSYbh2bAA=="
+  "signature": "cqVdLN3RuYg67yEbt4Qt3+KcIr1bp1SsL2cyS7+QLmgY+VdFyj1M6o+MKQhah6ttPvqabThstcshkYHaxeZ7AQ=="
 }
