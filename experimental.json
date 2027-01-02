@@ -1,10 +1,10 @@
 {
   "release": {
     "channel": "experimental",
-    "version": "0.8.0.169",
-    "notes": "ClassyCams Experimental 0.8.0.169: native Rust Playback indexing, fragment durations, and Compare clock reuse; direct Rust Recording Pulse coverage reduction; Rust Live overlay geometry; and seamless RTSP Live handover across CPU/GPU decoder changes.",
-    "size": 178137309,
-    "sha256": "ae2969f6079b8a754641094051eeb351daa62496f9cba62704c302ed4205c37e"
+    "version": "0.8.0.170",
+    "notes": "Experimental preview 0.8.0.170 (unqualified): pauses background reads during selected video, predicts late Playback pieces for proactive Data Saver switching, and releases hidden Live grid sockets while prioritizing first Playback picture. Incomplete beta qualification.",
+    "size": 178132874,
+    "sha256": "b96257849102a83da7b7580b931bdd3747f8c7253a4be0295d664c0b74c8af26"
   },
-  "signature": "HNwD9h7o0J98y099RVOsh9GYLXWGwol3dab1/T+9rClmOzRGJL/4DvgC9nwj7wIQhHaWdh3fIEThiiyN3XUyCA=="
+  "signature": "JrLDorfltshMyX9BSfJtoBlnKyLLX67Gipe/RmVuhU/F/9H5Zv6IlubdnQuE1tTw3ISUHI4N5PqxHQSYbh2bAA=="
 }
